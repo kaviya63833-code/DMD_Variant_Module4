@@ -1,0 +1,1791 @@
+Variant_ID,Gene,Chromosome,Start,Stop,Variant_Type,Clinical_Significance,Priority_Score,Priority_Category,Functional_Impact
+26246,DMD,X,32454796,32454796,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26248,DMD,X,32484931,32484931,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26249,DMD,X,32345978,32345978,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26250,DMD,X,31444621,31444621,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26251,DMD,X,31182736,31182736,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26252,DMD,X,31178784,31178784,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26255,DMD,X,32614438,32614439,Duplication,Pathogenic,7,HIGH,Structural
+26256,DMD,X,31875208,31875209,Indel,Pathogenic,6,HIGH,Structural
+26259,DMD,X,31875331,31875331,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26260,DMD,X,32844794,32844794,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26261,DMD,X,32501833,32501833,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26262,DMD,X,32501776,32501776,Deletion,Pathogenic,7,HIGH,Structural
+26263,DMD,X,32501821,32501821,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26264,DMD,X,32816565,32816565,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26265,DMD,X,32501752,32501752,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26266,DMD,X,31479104,31479104,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26267,DMD,X,32849753,32849753,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26268,DMD,X,32454660,32454660,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26271,DMD,X,32816482,32816482,Deletion,Pathogenic,7,HIGH,Structural
+26272,DMD,X,32545310,32545310,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26275,DMD,X,31180437,31180437,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26277,DMD,X,32849739,32849740,Deletion,Pathogenic,7,HIGH,Structural
+26278,DMD,X,32849736,32849736,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26279,DMD,X,32844848,32844849,Duplication,Pathogenic,7,HIGH,Structural
+26280,DMD,X,32699252,32699252,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26281,DMD,X,32699219,32699219,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26282,DMD,X,32699195,32699195,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26283,DMD,X,32699150,32699160,Deletion,Pathogenic,7,HIGH,Structural
+26285,DMD,X,32614347,32614347,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26286,DMD,X,32595870,32595870,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26287,DMD,X,32595757,32595757,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26288,DMD,X,32565742,32565742,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26289,DMD,X,32501827,32501827,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26290,DMD,X,32501818,32501818,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26291,DMD,X,32501757,32501808,Deletion,Pathogenic,7,HIGH,Structural
+26292,DMD,X,32485002,32485003,Insertion,Pathogenic,6,HIGH,Structural
+26293,DMD,X,32468539,32468539,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26294,DMD,X,32464674,32464674,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26295,DMD,X,32411772,32411772,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26296,DMD,X,32389605,32389605,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26297,DMD,X,32342123,32342123,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26298,DMD,X,32287619,32287619,Deletion,Pathogenic,7,HIGH,Structural
+26299,DMD,X,32217062,32217062,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26300,DMD,X,32216981,32216981,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26301,DMD,X,31929716,31929732,Deletion,Pathogenic,7,HIGH,Structural
+26302,DMD,X,31929718,31929718,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26305,DMD,X,31774100,31774100,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26309,DMD,X,31323625,31323625,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26312,DMD,X,31178751,31178751,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26316,DMD,X,31169519,31169519,Deletion,Pathogenic,7,HIGH,Structural
+26317,DMD,X,31169505,31169512,Indel,Pathogenic,6,HIGH,Structural
+26319,DMD,X,32448611,32448611,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26321,DMD,X,31206663,31206663,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26322,DMD,X,32438372,32438372,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26323,DMD,X,32816621,32816621,Deletion,Pathogenic,7,HIGH,Structural
+26324,DMD,X,32216988,32217003,Deletion,Pathogenic,7,HIGH,Structural
+26325,DMD,X,31261301,31261301,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+26327,DMD,X,31478330,31478330,single nucleotide variant,Pathogenic,6,HIGH,SNV
+26329,DMD,X,32310214,32310214,single nucleotide variant,Pathogenic,6,HIGH,SNV
+38917,DMD,X,33211304,33211304,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100321,DMD,X,31180423,31180423,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100322,DMD,X,31180369,31180369,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100326,DMD,X,32645101,32645101,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100328,DMD,X,31178721,31178721,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100329,DMD,X,31178700,31178700,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100330,DMD,X,31178668,31178668,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100331,DMD,X,31177935,31177936,Duplication,Pathogenic,7,HIGH,Structural
+100334,DMD,X,31169548,31169549,Deletion,Pathogenic,7,HIGH,Structural
+100335,DMD,X,31169542,31169543,Deletion,Pathogenic,7,HIGH,Structural
+100336,DMD,X,31169542,31169542,Deletion,Pathogenic,7,HIGH,Structural
+100337,DMD,X,32645065,32645065,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100343,DMD,X,31147447,31147447,Deletion,Pathogenic,7,HIGH,Structural
+100347,DMD,X,31147270,31147270,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+100354,DMD,X,32644202,32644202,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100355,DMD,X,32644177,32644177,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100356,DMD,X,32644156,32644157,Duplication,Pathogenic,7,HIGH,Structural
+100360,DMD,X,32614462,32614462,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100363,DMD,X,32614414,32614414,Deletion,Pathogenic,7,HIGH,Structural
+100365,DMD,X,32849775,32849776,Duplication,Pathogenic,7,HIGH,Structural
+100368,DMD,X,32614320,32614320,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100369,DMD,X,32614302,32614302,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100375,DMD,X,32573834,32573834,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100379,DMD,X,32573608,32573608,Deletion,Pathogenic,7,HIGH,Structural
+100383,DMD,X,32565808,32565808,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100384,DMD,X,32565794,32565794,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100386,DMD,X,32565704,32565704,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100389,DMD,X,32545295,32545295,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100392,DMD,X,32545202,32545202,Deletion,Pathogenic,7,HIGH,Structural
+100400,DMD,X,32518015,32518019,Deletion,Pathogenic,7,HIGH,Structural
+100402,DMD,X,32501838,32501841,Deletion,Pathogenic,7,HIGH,Structural
+100404,DMD,X,32501803,32501803,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100405,DMD,X,32501754,32501754,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100406,DMD,X,32501753,32501753,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100408,DMD,X,32491519,32491519,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+100411,DMD,X,32491480,32491480,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100412,DMD,X,32491463,32491463,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100417,DMD,X,32491381,32491381,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100418,DMD,X,32844796,32844796,Deletion,Pathogenic,7,HIGH,Structural
+100420,DMD,X,32491352,32491352,Deletion,Pathogenic,7,HIGH,Structural
+100426,DMD,X,32491276,32491276,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100430,DMD,X,32485072,32485072,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100432,DMD,X,32484964,32484964,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100436,DMD,X,32484918,32484918,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100437,DMD,X,32472310,32472310,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100438,DMD,X,32472297,32472297,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100442,DMD,X,32472247,32472247,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100443,DMD,X,33211285,33211285,Deletion,Pathogenic,7,HIGH,Structural
+100444,DMD,X,32472183,32472184,Duplication,Pathogenic,7,HIGH,Structural
+100445,DMD,X,32468712,32468712,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100446,DMD,X,32468706,32468706,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100447,DMD,X,32468683,32468683,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100450,DMD,X,32468601,32468601,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100451,DMD,X,32468584,32468584,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100454,DMD,X,33211281,33211281,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100476,DMD,X,32468509,32468509,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100483,DMD,X,32464585,32464585,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100484,DMD,X,32463576,32463576,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100485,DMD,X,32823316,32823316,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100489,DMD,X,32463438,32463438,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100492,DMD,X,32463436,32463436,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+100493,DMD,X,32454833,32454833,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100497,DMD,X,32454685,32454685,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100498,DMD,X,32454660,32454660,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100501,DMD,X,32448602,32448603,Duplication,Pathogenic/Likely pathogenic,7,HIGH,Structural
+100505,DMD,X,32448495,32448495,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+100506,DMD,X,32448457,32448463,Indel,Pathogenic,6,HIGH,Structural
+100512,DMD,X,32411868,32411868,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100514,DMD,X,32816585,32816586,Deletion,Pathogenic,7,HIGH,Structural
+100519,DMD,X,32390100,32390101,Deletion,Pathogenic,7,HIGH,Structural
+100522,DMD,X,32816564,32816564,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+100523,DMD,X,32389644,32389644,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100524,DMD,X,32389614,32389614,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100527,DMD,X,32389547,32389548,Deletion,Pathogenic,7,HIGH,Structural
+100529,DMD,X,32389519,32389519,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+100530,DMD,X,32389496,32389496,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100533,DMD,X,32386449,32386450,Deletion,Pathogenic,7,HIGH,Structural
+100535,DMD,X,32386349,32386350,Duplication,Pathogenic,7,HIGH,Structural
+100541,DMD,X,32380512,32380512,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100543,DMD,X,32816509,32816509,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100544,DMD,X,32365137,32365143,Deletion,Pathogenic,7,HIGH,Structural
+100546,DMD,X,32365049,32365049,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100551,DMD,X,32364684,32364684,Deletion,Pathogenic,7,HIGH,Structural
+100552,DMD,X,32364638,32364639,Indel,Pathogenic,6,HIGH,Structural
+100553,DMD,X,32364609,32364612,Deletion,Pathogenic,7,HIGH,Structural
+100554,DMD,X,32364602,32364602,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100558,DMD,X,32362826,32362826,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100568,DMD,X,32348501,32348501,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100569,DMD,X,32345999,32345999,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100570,DMD,X,32345975,32345975,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100576,DMD,X,32343233,32343233,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100581,DMD,X,32342249,32342249,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100584,DMD,X,32809559,32809559,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100586,DMD,X,32310261,32310261,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100588,DMD,X,32310199,32310199,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100589,DMD,X,32310182,32310185,Deletion,Pathogenic,7,HIGH,Structural
+100591,DMD,X,32310127,32310127,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100593,DMD,X,32809527,32809527,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100594,DMD,X,32287637,32287637,Deletion,Pathogenic,7,HIGH,Structural
+100596,DMD,X,32287593,32287593,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100597,DMD,X,32287536,32287536,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100643,DMD,X,32809492,32809492,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100650,DMD,X,31929602,31929602,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100652,DMD,X,31875343,31875343,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100653,DMD,X,31875322,31875322,Deletion,Pathogenic,7,HIGH,Structural
+100654,DMD,X,31875299,31875300,Duplication,Pathogenic,7,HIGH,Structural
+100658,DMD,X,31836729,31836729,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100660,DMD,X,31819974,31819974,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100670,DMD,X,31729739,31729739,Deletion,Pathogenic,7,HIGH,Structural
+100672,DMD,X,31729634,31729634,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100673,DMD,X,31679575,31679575,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100674,DMD,X,31679565,31679565,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100675,DMD,X,31679564,31679564,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100678,DMD,X,31679476,31679476,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100681,DMD,X,31658123,31658123,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100682,DMD,X,31658095,31658095,Deletion,Pathogenic,7,HIGH,Structural
+100685,DMD,X,31627825,31627826,Deletion,Pathogenic,7,HIGH,Structural
+100686,DMD,X,31627821,31627821,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100687,DMD,X,31627804,31627804,Deletion,Pathogenic,7,HIGH,Structural
+100702,DMD,X,31507313,31507313,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100704,DMD,X,31507296,31507297,Deletion,Pathogenic,7,HIGH,Structural
+100707,DMD,X,31496892,31496892,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100708,DMD,X,31496871,31496871,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100710,DMD,X,31479043,31479043,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100723,DMD,X,31348594,31348594,Deletion,Pathogenic,7,HIGH,Structural
+100725,DMD,X,31323659,31323659,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100737,DMD,X,31261663,31261663,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+100739,DMD,X,31223071,31223071,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100741,DMD,X,31223046,31223046,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+100742,DMD,X,31223046,31223046,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+100745,DMD,X,31206668,31206668,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+100749,DMD,X,32650983,32650983,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100755,DMD,X,31204120,31204120,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100760,DMD,X,31204000,31204001,Duplication,Pathogenic,7,HIGH,Structural
+100762,DMD,X,31182861,31182861,single nucleotide variant,Pathogenic,6,HIGH,SNV
+100763,DMD,X,31182849,31182858,Deletion,Pathogenic,7,HIGH,Structural
+100764,DMD,X,31182850,31182850,single nucleotide variant,Pathogenic,6,HIGH,SNV
+172184,DMD,X,32573529,32573529,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+177048,DMD,X,32484967,32484967,single nucleotide variant,Pathogenic,6,HIGH,SNV
+177178,DMD,X,32468704,32468704,single nucleotide variant,Pathogenic,6,HIGH,SNV
+177309,DMD,X,31478363,31478363,single nucleotide variant,Pathogenic,6,HIGH,SNV
+177441,DMD,X,32454733,32454733,single nucleotide variant,Pathogenic,6,HIGH,SNV
+177442,DMD,X,32697947,32697947,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+177475,DMD,X,31323659,31323659,single nucleotide variant,Pathogenic,6,HIGH,SNV
+177526,DMD,X,32348491,32348491,single nucleotide variant,Pathogenic,6,HIGH,SNV
+177531,DMD,X,32380549,32380549,single nucleotide variant,Pathogenic,6,HIGH,SNV
+177584,DMD,X,32491415,32491415,single nucleotide variant,Pathogenic,6,HIGH,SNV
+190430,DMD,X,33211298,33211299,Indel,Pathogenic,6,HIGH,Structural
+190826,DMD,X,32645020,32645020,single nucleotide variant,Pathogenic,6,HIGH,SNV
+190827,DMD,X,32645043,32645043,Deletion,Pathogenic,7,HIGH,Structural
+191032,DMD,X,32644177,32644177,single nucleotide variant,Pathogenic,6,HIGH,SNV
+191033,DMD,X,32644315,32644315,single nucleotide variant,Pathogenic,6,HIGH,SNV
+191547,DMD,X,32573744,32573744,single nucleotide variant,Pathogenic,6,HIGH,SNV
+191799,DMD,X,32565782,32565782,single nucleotide variant,Pathogenic,6,HIGH,SNV
+192652,DMD,X,32491297,32491298,Deletion,Pathogenic,7,HIGH,Structural
+192656,DMD,X,32491420,32491420,single nucleotide variant,Pathogenic,6,HIGH,SNV
+192761,DMD,X,32484918,32484918,single nucleotide variant,Pathogenic,6,HIGH,SNV
+192839,DMD,X,32472311,32472311,single nucleotide variant,Pathogenic,6,HIGH,SNV
+192840,DMD,X,32472297,32472298,Deletion,Pathogenic,7,HIGH,Structural
+193127,DMD,X,32454765,32454768,Deletion,Pathogenic,7,HIGH,Structural
+193128,DMD,X,32454730,32454730,single nucleotide variant,Pathogenic,6,HIGH,SNV
+193287,DMD,X,32441263,32441263,single nucleotide variant,Pathogenic,6,HIGH,SNV
+193533,DMD,X,32849781,32849781,single nucleotide variant,Pathogenic,6,HIGH,SNV
+193856,DMD,X,32390100,32390100,single nucleotide variant,Pathogenic,6,HIGH,SNV
+194025,DMD,X,32386461,32386461,Deletion,Pathogenic,7,HIGH,Structural
+194058,DMD,X,32380682,32380682,single nucleotide variant,Pathogenic,6,HIGH,SNV
+194573,DMD,X,32343176,32343176,Deletion,Pathogenic,7,HIGH,Structural
+194595,DMD,X,32342154,32342154,single nucleotide variant,Pathogenic,6,HIGH,SNV
+194643,DMD,X,32287581,32287581,Deletion,Pathogenic,7,HIGH,Structural
+194705,DMD,X,31932168,31932169,Duplication,Pathogenic,7,HIGH,Structural
+194754,DMD,X,31875304,31875304,single nucleotide variant,Pathogenic,6,HIGH,SNV
+194919,DMD,X,32823360,32823361,Duplication,Pathogenic,7,HIGH,Structural
+195073,DMD,X,31820036,31820037,Duplication,Pathogenic,7,HIGH,Structural
+195074,DMD,X,31819988,31819989,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+195086,DMD,X,31774058,31774058,Deletion,Pathogenic,7,HIGH,Structural
+195141,DMD,X,31627706,31627706,Deletion,Pathogenic,7,HIGH,Structural
+195172,DMD,X,31478995,31478995,single nucleotide variant,Pathogenic,6,HIGH,SNV
+195181,DMD,X,31478376,31478376,single nucleotide variant,Pathogenic,6,HIGH,SNV
+195324,DMD,X,32816570,32816583,Deletion,Pathogenic,7,HIGH,Structural
+195481,DMD,X,31323606,31323606,single nucleotide variant,Pathogenic,6,HIGH,SNV
+195535,DMD,X,31180478,31180478,single nucleotide variant,Pathogenic,6,HIGH,SNV
+195662,DMD,X,32809577,32809577,single nucleotide variant,Pathogenic,6,HIGH,SNV
+195663,DMD,X,32809594,32809595,Duplication,Pathogenic,7,HIGH,Structural
+195664,DMD,X,32809515,32809515,Deletion,Pathogenic,7,HIGH,Structural
+195665,DMD,X,32809570,32809570,single nucleotide variant,Pathogenic,6,HIGH,SNV
+195826,DMD,X,31147520,31147520,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+198588,DMD,X,32485100,32485100,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+213665,DMD,X,32438312,32438312,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+213840,DMD,X,31169492,31169492,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213841,DMD,X,31169584,31169584,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213842,DMD,X,31178668,31178668,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213843,DMD,X,31178759,31178759,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+213844,DMD,X,31182770,31182771,Duplication,Pathogenic,7,HIGH,Structural
+213845,DMD,X,31209509,31209510,Duplication,Pathogenic,7,HIGH,Structural
+213848,DMD,X,31507279,31507279,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213849,DMD,X,31507314,31507314,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213850,DMD,X,31627852,31627852,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213851,DMD,X,31657988,31657988,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+213852,DMD,X,31679430,31679430,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213853,DMD,X,31679492,31679492,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213854,DMD,X,31836813,31836813,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213855,DMD,X,31968341,31968342,Duplication,Pathogenic,7,HIGH,Structural
+213856,DMD,X,32287688,32287691,Deletion,Pathogenic,7,HIGH,Structural
+213857,DMD,X,32342105,32342105,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213858,DMD,X,32343232,32343232,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213859,DMD,X,32343268,32343271,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+213860,DMD,X,32346068,32346068,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213861,DMD,X,32348504,32348504,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213862,DMD,X,32364605,32364605,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213863,DMD,X,32365127,32365127,Deletion,Pathogenic,7,HIGH,Structural
+213864,DMD,X,32380626,32380626,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213865,DMD,X,32386378,32386378,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213866,DMD,X,32390175,32390175,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213867,DMD,X,32454831,32454837,Deletion,Pathogenic,7,HIGH,Structural
+213868,DMD,X,32463444,32463444,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213869,DMD,X,32468669,32468669,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213870,DMD,X,32472311,32472311,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+213871,DMD,X,32484925,32484925,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213872,DMD,X,32485102,32485102,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+213873,DMD,X,32491288,32491288,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213874,DMD,X,32491492,32491492,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213875,DMD,X,32501767,32501767,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213876,DMD,X,32518085,32518085,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213877,DMD,X,32573766,32573766,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213878,DMD,X,32573786,32573786,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213879,DMD,X,32595877,32595877,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213880,DMD,X,32614397,32614397,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213881,DMD,X,32644131,32644131,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213882,DMD,X,32644139,32644139,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213883,DMD,X,32644315,32644315,Deletion,Pathogenic,7,HIGH,Structural
+213884,DMD,X,32816642,32816642,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213885,DMD,X,32823297,32823297,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213886,DMD,X,32823369,32823370,Duplication,Pathogenic,7,HIGH,Structural
+213887,DMD,X,32823372,32823372,Deletion,Pathogenic,7,HIGH,Structural
+213888,DMD,X,32823389,32823389,single nucleotide variant,Pathogenic,6,HIGH,SNV
+213889,DMD,X,32849821,32849821,single nucleotide variant,Pathogenic,6,HIGH,SNV
+227452,DMD,X,31968451,31968451,single nucleotide variant,Pathogenic,6,HIGH,SNV
+243793,DMD,X,31679466,31679466,Deletion,Pathogenic,7,HIGH,Structural
+243797,DMD,X,32346023,32346023,single nucleotide variant,Pathogenic,6,HIGH,SNV
+243799,DMD,X,32365175,32365175,single nucleotide variant,Pathogenic,6,HIGH,SNV
+243804,DMD,X,32573638,32573638,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+243806,DMD,X,32595855,32595855,single nucleotide variant,Pathogenic,6,HIGH,SNV
+260304,DMD,X,31178742,31178742,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+260305,DMD,X,31209558,31209558,Deletion,Pathogenic,7,HIGH,Structural
+260306,DMD,X,31209587,31209590,Deletion,Pathogenic,7,HIGH,Structural
+260307,DMD,X,31348571,31348571,single nucleotide variant,Pathogenic,6,HIGH,SNV
+260308,DMD,X,31507455,31507455,single nucleotide variant,Pathogenic,6,HIGH,SNV
+260309,DMD,X,31932079,31932079,single nucleotide variant,Pathogenic,6,HIGH,SNV
+260310,DMD,X,32362799,32362799,single nucleotide variant,Pathogenic,6,HIGH,SNV
+260311,DMD,X,32464603,32464603,single nucleotide variant,Pathogenic,6,HIGH,SNV
+264885,DMD,X,31147477,31147478,Indel,Pathogenic,6,HIGH,Structural
+264887,DMD,X,32644175,32644175,single nucleotide variant,Pathogenic,6,HIGH,SNV
+265005,DMD,X,32287528,32287528,single nucleotide variant,Pathogenic,6,HIGH,SNV
+265157,DMD,X,32565829,32565829,single nucleotide variant,Pathogenic,6,HIGH,SNV
+265416,DMD,X,33174335,33174335,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+265649,DMD,X,32364704,32364704,single nucleotide variant,Pathogenic,6,HIGH,SNV
+266466,DMD,X,32364647,32364647,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+266467,DMD,X,32491296,32491296,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+266470,DMD,X,32491387,32491387,single nucleotide variant,Pathogenic,6,HIGH,SNV
+266530,DMD,X,31627778,31627779,Duplication,Pathogenic,7,HIGH,Structural
+267078,DMD,X,31169519,31169519,single nucleotide variant,Pathogenic,6,HIGH,SNV
+267086,DMD,X,32614368,32614368,single nucleotide variant,Pathogenic,6,HIGH,SNV
+267583,DMD,X,33020138,33020138,single nucleotide variant,Pathogenic,6,HIGH,SNV
+267633,DMD,X,32614377,32614398,Deletion,Pathogenic,7,HIGH,Structural
+267650,DMD,X,32545157,32545157,single nucleotide variant,Pathogenic,6,HIGH,SNV
+267950,DMD,X,31173588,31173588,single nucleotide variant,Pathogenic,6,HIGH,SNV
+268182,DMD,X,32364596,32364596,single nucleotide variant,Pathogenic,6,HIGH,SNV
+268375,DMD,X,32645065,32645066,Duplication,Pathogenic,7,HIGH,Structural
+268698,DMD,X,31180394,31180394,single nucleotide variant,Pathogenic,6,HIGH,SNV
+269099,DMD,X,32809492,32809492,single nucleotide variant,Pathogenic,6,HIGH,SNV
+269161,DMD,X,32816541,32816541,single nucleotide variant,Pathogenic,6,HIGH,SNV
+269432,DMD,X,32343133,32343133,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+269469,DMD,X,32464624,32464624,Deletion,Pathogenic,7,HIGH,Structural
+269587,DMD,X,31172381,31172381,Deletion,Pathogenic,7,HIGH,Structural
+269853,DMD,X,32823332,32823333,Duplication,Pathogenic,7,HIGH,Structural
+269854,DMD,X,32216960,32216961,Insertion,Pathogenic,6,HIGH,Structural
+270021,DMD,X,32595765,32595765,single nucleotide variant,Pathogenic,6,HIGH,SNV
+270158,DMD,X,32644314,32644314,single nucleotide variant,Pathogenic,6,HIGH,SNV
+270276,DMD,X,32849734,32849735,Duplication,Pathogenic,7,HIGH,Structural
+270392,DMD,X,32614302,32614302,single nucleotide variant,Pathogenic,6,HIGH,SNV
+270482,DMD,X,32386428,32386434,Deletion,Pathogenic,7,HIGH,Structural
+270633,DMD,X,31169543,31169543,Deletion,Pathogenic,7,HIGH,Structural
+270635,DMD,X,32595828,32595829,Duplication,Pathogenic,7,HIGH,Structural
+270814,DMD,X,32287596,32287596,single nucleotide variant,Pathogenic,6,HIGH,SNV
+271070,DMD,X,32411811,32411811,single nucleotide variant,Pathogenic,6,HIGH,SNV
+271675,DMD,X,32448495,32448495,single nucleotide variant,Pathogenic,6,HIGH,SNV
+271694,DMD,X,32565738,32565738,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+271861,DMD,X,31178766,31178766,Deletion,Pathogenic,7,HIGH,Structural
+271930,DMD,X,32545274,32545275,Deletion,Pathogenic,7,HIGH,Structural
+272307,DMD,X,32348493,32348494,Duplication,Pathogenic,7,HIGH,Structural
+272401,DMD,X,31147500,31147500,single nucleotide variant,Pathogenic,6,HIGH,SNV
+272414,DMD,X,32849726,32849726,single nucleotide variant,Pathogenic,6,HIGH,SNV
+272713,DMD,X,32472252,32472252,single nucleotide variant,Pathogenic,6,HIGH,SNV
+272962,DMD,X,31209497,31209497,single nucleotide variant,Pathogenic,6,HIGH,SNV
+273160,DMD,X,32389536,32389536,single nucleotide variant,Pathogenic,6,HIGH,SNV
+274229,DMD,X,31478375,31478375,single nucleotide variant,Pathogenic,6,HIGH,SNV
+274230,DMD,X,31147420,31147421,Duplication,Pathogenic,7,HIGH,Structural
+274498,DMD,X,32390103,32390103,single nucleotide variant,Pathogenic,6,HIGH,SNV
+274507,DMD,X,32463458,32463458,single nucleotide variant,Pathogenic,6,HIGH,SNV
+274632,DMD,X,32595824,32595825,Duplication,Pathogenic,7,HIGH,Structural
+274682,DMD,X,32348510,32348510,single nucleotide variant,Pathogenic,6,HIGH,SNV
+274801,DMD,X,31929701,31929704,Deletion,Pathogenic,7,HIGH,Structural
+274823,DMD,X,33020134,33020138,Deletion,Pathogenic,7,HIGH,Structural
+274836,DMD,X,32380509,32380509,single nucleotide variant,Pathogenic,6,HIGH,SNV
+274841,DMD,X,31180483,31180483,single nucleotide variant,Pathogenic,6,HIGH,SNV
+275146,DMD,X,32816641,32816641,single nucleotide variant,Pathogenic,6,HIGH,SNV
+275255,DMD,X,32644984,32644985,Duplication,Pathogenic/Likely pathogenic,7,HIGH,Structural
+353883,DMD,X,32287680,32287680,single nucleotide variant,Pathogenic,6,HIGH,SNV
+360601,DMD,X,32595756,32595756,single nucleotide variant,Pathogenic,6,HIGH,SNV
+360687,DMD,X,32545158,32545158,single nucleotide variant,Pathogenic,6,HIGH,SNV
+361093,DMD,X,32343174,32343174,single nucleotide variant,Pathogenic,6,HIGH,SNV
+361095,DMD,X,32573812,32573812,single nucleotide variant,Pathogenic,6,HIGH,SNV
+361096,DMD,X,32849737,32849737,Deletion,Likely pathogenic,6,HIGH,Structural
+361242,DMD,X,32343221,32343221,Deletion,Pathogenic,7,HIGH,Structural
+361526,DMD,X,33020152,33020153,Duplication,Likely pathogenic,6,HIGH,Structural
+378246,DMD,X,32342264,32342264,single nucleotide variant,Pathogenic,6,HIGH,SNV
+379347,DMD,X,32342150,32342150,single nucleotide variant,Pathogenic,6,HIGH,SNV
+404189,DMD,X,31444524,31444525,Duplication,Pathogenic,7,HIGH,Structural
+404195,DMD,X,31204113,31204122,Deletion,Likely pathogenic,6,HIGH,Structural
+404198,DMD,X,31223123,31223148,Deletion,Likely pathogenic,6,HIGH,Structural
+404200,DMD,X,31261000,31261003,Deletion,Pathogenic,7,HIGH,Structural
+404209,DMD,X,31627681,31627681,single nucleotide variant,Pathogenic,6,HIGH,SNV
+404214,DMD,X,32364626,32364626,single nucleotide variant,Pathogenic,6,HIGH,SNV
+404218,DMD,X,32365187,32365187,single nucleotide variant,Pathogenic,6,HIGH,SNV
+404224,DMD,X,31820041,31820043,Indel,Pathogenic,6,HIGH,Structural
+404225,DMD,X,31875217,31875218,Deletion,Pathogenic,7,HIGH,Structural
+404228,DMD,X,31932180,31932180,Deletion,Pathogenic,7,HIGH,Structural
+404229,DMD,X,32438240,32438240,single nucleotide variant,Pathogenic,6,HIGH,SNV
+404231,DMD,X,31968337,31968337,single nucleotide variant,Pathogenic,6,HIGH,SNV
+404245,DMD,X,32485057,32485057,single nucleotide variant,Pathogenic,6,HIGH,SNV
+404248,DMD,X,32518098,32518098,single nucleotide variant,Pathogenic,6,HIGH,SNV
+404261,DMD,X,32545250,32545250,single nucleotide variant,Pathogenic,6,HIGH,SNV
+404273,DMD,X,32545250,32545251,Duplication,Pathogenic,7,HIGH,Structural
+404274,DMD,X,32573796,32573796,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+404277,DMD,X,32645052,32645052,single nucleotide variant,Pathogenic,6,HIGH,SNV
+404293,DMD,X,32844808,32844809,Duplication,Pathogenic,7,HIGH,Structural
+404521,DMD,X,31147274,31147274,single nucleotide variant,Pathogenic,6,HIGH,SNV
+404522,DMD,X,31147347,31147347,Deletion,Pathogenic,7,HIGH,Structural
+404525,DMD,X,31169589,31169590,Insertion,Pathogenic,6,HIGH,Structural
+404530,DMD,X,31206610,31206610,single nucleotide variant,Pathogenic,6,HIGH,SNV
+404533,DMD,X,31478129,31478129,single nucleotide variant,Pathogenic,6,HIGH,SNV
+404541,DMD,X,32287702,32287702,single nucleotide variant,Pathogenic,6,HIGH,SNV
+404542,DMD,X,31209627,31209627,Deletion,Pathogenic,7,HIGH,Structural
+404544,DMD,X,31496944,31496945,Indel,Pathogenic/Likely pathogenic,6,HIGH,Structural
+404546,DMD,X,32342131,32342138,Deletion,Pathogenic,7,HIGH,Structural
+404547,DMD,X,32343226,32343226,single nucleotide variant,Pathogenic,6,HIGH,SNV
+404549,DMD,X,32365108,32365111,Deletion,Pathogenic,7,HIGH,Structural
+404550,DMD,X,32287614,32287614,Deletion,Pathogenic,7,HIGH,Structural
+404554,DMD,X,32484988,32484989,Duplication,Pathogenic,7,HIGH,Structural
+404563,DMD,X,32644963,32644963,single nucleotide variant,Pathogenic,6,HIGH,SNV
+404564,DMD,X,32454659,32454659,single nucleotide variant,Pathogenic,6,HIGH,SNV
+404569,DMD,X,32518024,32518024,single nucleotide variant,Pathogenic,6,HIGH,SNV
+404574,DMD,X,32849760,32849761,Duplication,Pathogenic,7,HIGH,Structural
+411311,DMD,X,31147421,31147421,single nucleotide variant,Pathogenic,6,HIGH,SNV
+411312,DMD,X,31209690,31209691,Deletion,Pathogenic,7,HIGH,Structural
+411313,DMD,X,31507280,31507280,single nucleotide variant,Pathogenic,6,HIGH,SNV
+411317,DMD,X,32386443,32386446,Deletion,Pathogenic,7,HIGH,Structural
+411318,DMD,X,32454778,32454778,single nucleotide variant,Pathogenic,6,HIGH,SNV
+411320,DMD,X,32491344,32491344,single nucleotide variant,Pathogenic,6,HIGH,SNV
+417651,DMD,X,31178681,31178681,Deletion,Likely pathogenic,6,HIGH,Structural
+417654,DMD,X,32438240,32438240,Deletion,Likely pathogenic,6,HIGH,Structural
+422466,DMD,X,32310215,32310215,Deletion,Pathogenic,7,HIGH,Structural
+433326,DMD,X,31478261,31478261,single nucleotide variant,Pathogenic,6,HIGH,SNV
+433327,DMD,X,31496946,31496946,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+433328,DMD,X,32491414,32491414,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+433329,DMD,X,32491483,32491483,single nucleotide variant,Pathogenic,6,HIGH,SNV
+433330,DMD,X,32614304,32614304,Deletion,Pathogenic,7,HIGH,Structural
+433495,DMD,X,32545226,32545226,single nucleotide variant,Pathogenic,6,HIGH,SNV
+433496,DMD,X,32380508,32380508,single nucleotide variant,Pathogenic,6,HIGH,SNV
+433497,DMD,X,31209501,31209501,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+433499,DMD,X,31658118,31658118,single nucleotide variant,Pathogenic,6,HIGH,SNV
+433501,DMD,X,31478163,31478163,single nucleotide variant,Pathogenic,6,HIGH,SNV
+433502,DMD,X,32438252,32438252,Deletion,Pathogenic,7,HIGH,Structural
+433503,DMD,X,31627693,31627693,single nucleotide variant,Pathogenic,6,HIGH,SNV
+439925,DMD,X,32738791,32738791,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+442411,DMD,X,31178771,31178771,Deletion,Pathogenic,7,HIGH,Structural
+442412,DMD,X,31348554,31348554,single nucleotide variant,Pathogenic,6,HIGH,SNV
+442413,DMD,X,31627694,31627694,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+442415,DMD,X,31679588,31679588,single nucleotide variant,Pathogenic,6,HIGH,SNV
+442417,DMD,X,32216931,32216931,single nucleotide variant,Pathogenic,6,HIGH,SNV
+442418,DMD,X,32342171,32342171,single nucleotide variant,Pathogenic,6,HIGH,SNV
+442421,DMD,X,32464645,32464645,single nucleotide variant,Pathogenic,6,HIGH,SNV
+442422,DMD,X,32485078,32485078,Deletion,Pathogenic,7,HIGH,Structural
+442423,DMD,X,32491475,32491476,Insertion,Pathogenic,6,HIGH,Structural
+442424,DMD,X,32644122,32644159,Deletion,Likely pathogenic,6,HIGH,Structural
+442426,DMD,X,32644153,32644153,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+442429,DMD,X,32809553,32809553,single nucleotide variant,Pathogenic,6,HIGH,SNV
+446624,DMD,X,31479076,31479076,single nucleotide variant,Pathogenic,6,HIGH,SNV
+446627,DMD,X,32217037,32217037,single nucleotide variant,Pathogenic,6,HIGH,SNV
+446628,DMD,X,32380691,32380691,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+446634,DMD,X,32809613,32809613,single nucleotide variant,Pathogenic,6,HIGH,SNV
+470679,DMD,X,31182822,31182831,Deletion,Pathogenic,7,HIGH,Structural
+470684,DMD,X,31206581,31206581,single nucleotide variant,Pathogenic,6,HIGH,SNV
+470693,DMD,X,31478368,31478368,Deletion,Pathogenic,7,HIGH,Structural
+470701,DMD,X,31875187,31875187,single nucleotide variant,Pathogenic,6,HIGH,SNV
+470723,DMD,X,31875368,31875384,Deletion,Likely pathogenic,6,HIGH,Structural
+470737,DMD,X,31932229,31932229,single nucleotide variant,Pathogenic,6,HIGH,SNV
+470743,DMD,X,32343233,32343260,Deletion,Pathogenic,7,HIGH,Structural
+470754,DMD,X,32472310,32472310,single nucleotide variant,Pathogenic,6,HIGH,SNV
+470771,DMD,X,32699257,32699257,single nucleotide variant,Pathogenic,6,HIGH,SNV
+471457,DMD,X,31182784,31182784,single nucleotide variant,Pathogenic,6,HIGH,SNV
+471479,DMD,X,31820016,31820016,Deletion,Pathogenic,7,HIGH,Structural
+471483,DMD,X,31875300,31875300,Deletion,Pathogenic,7,HIGH,Structural
+471510,DMD,X,32365126,32365127,Indel,Pathogenic,6,HIGH,Structural
+471519,DMD,X,32461403,32461403,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+471533,DMD,X,32565829,32565829,single nucleotide variant,Pathogenic,6,HIGH,SNV
+471852,DMD,X,31479046,31479047,Duplication,Pathogenic,7,HIGH,Structural
+471853,DMD,X,32216930,32216930,single nucleotide variant,Pathogenic,6,HIGH,SNV
+471869,DMD,X,32699111,32699111,single nucleotide variant,Pathogenic,6,HIGH,SNV
+471871,DMD,X,32849727,32849727,single nucleotide variant,Pathogenic,6,HIGH,SNV
+471872,DMD,X,33211294,33211294,Deletion,Pathogenic,7,HIGH,Structural
+472121,DMD,X,31177956,31177956,Deletion,Pathogenic,7,HIGH,Structural
+472139,DMD,X,32614309,32614309,Deletion,Pathogenic,7,HIGH,Structural
+485824,DMD,X,31774193,31774193,single nucleotide variant,Pathogenic,6,HIGH,SNV
+485826,DMD,X,32485053,32485053,single nucleotide variant,Pathogenic,6,HIGH,SNV
+485827,DMD,X,32809512,32809512,Deletion,Pathogenic,7,HIGH,Structural
+488102,DMD,X,32472310,32472310,Deletion,Pathogenic,7,HIGH,Structural
+488347,DMD,X,32468712,32468712,single nucleotide variant,Pathogenic,6,HIGH,SNV
+488502,DMD,X,31507408,31507408,Deletion,Pathogenic,7,HIGH,Structural
+488531,DMD,X,31479101,31479102,Duplication,Likely pathogenic,6,HIGH,Structural
+488571,DMD,X,32454659,32454660,Duplication,Pathogenic,7,HIGH,Structural
+488596,DMD,X,32386366,32386366,single nucleotide variant,Pathogenic,6,HIGH,SNV
+488607,DMD,X,32595756,32595756,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+488653,DMD,X,31679587,31679587,single nucleotide variant,Pathogenic,6,HIGH,SNV
+488725,DMD,X,31169542,31169543,Duplication,Pathogenic,7,HIGH,Structural
+488777,DMD,X,32411865,32411865,single nucleotide variant,Pathogenic,6,HIGH,SNV
+488912,DMD,X,32364597,32364597,Deletion,Pathogenic,7,HIGH,Structural
+488926,DMD,X,32816633,32816633,Deletion,Pathogenic,7,HIGH,Structural
+488951,DMD,X,32342112,32342112,Deletion,Pathogenic,7,HIGH,Structural
+489065,DMD,X,31169492,31169492,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+489395,DMD,X,31836748,31836748,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+489779,DMD,X,32816519,32816520,Insertion,Pathogenic,6,HIGH,Structural
+490009,DMD,X,32573789,32573790,Insertion,Pathogenic,6,HIGH,Structural
+490010,DMD,X,32216931,32216931,Deletion,Pathogenic,7,HIGH,Structural
+490409,DMD,X,31968409,31968409,single nucleotide variant,Pathogenic,6,HIGH,SNV
+490611,DMD,X,32342222,32342222,single nucleotide variant,Pathogenic,6,HIGH,SNV
+490612,DMD,X,32386393,32386393,single nucleotide variant,Pathogenic,6,HIGH,SNV
+490728,DMD,X,31968480,31968481,Deletion,Pathogenic,7,HIGH,Structural
+490961,DMD,X,32468692,32468692,single nucleotide variant,Pathogenic,6,HIGH,SNV
+491034,DMD,X,32348447,32348447,single nucleotide variant,Pathogenic,6,HIGH,SNV
+491152,DMD,X,31932190,31932191,Deletion,Pathogenic,7,HIGH,Structural
+491153,DMD,X,32389524,32389524,single nucleotide variant,Pathogenic,6,HIGH,SNV
+491304,DMD,X,32343160,32343160,single nucleotide variant,Pathogenic,6,HIGH,SNV
+491470,DMD,X,32390124,32390125,Deletion,Pathogenic,7,HIGH,Structural
+492119,DMD,X,32464584,32464584,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+492131,DMD,X,32348520,32348520,Deletion,Pathogenic,7,HIGH,Structural
+492133,DMD,X,31932174,31932177,Deletion,Pathogenic,7,HIGH,Structural
+492134,DMD,X,31478105,31478105,single nucleotide variant,Pathogenic,6,HIGH,SNV
+492226,DMD,X,32343278,32343278,Deletion,Pathogenic,7,HIGH,Structural
+492519,DMD,X,31180369,31180369,single nucleotide variant,Pathogenic,6,HIGH,SNV
+492555,DMD,X,31875233,31875234,Deletion,Pathogenic,7,HIGH,Structural
+492642,DMD,X,32345977,32345981,Deletion,Pathogenic,7,HIGH,Structural
+492684,DMD,X,32644208,32644208,single nucleotide variant,Pathogenic,6,HIGH,SNV
+492761,DMD,X,31479004,31479004,single nucleotide variant,Pathogenic,6,HIGH,SNV
+492762,DMD,X,32390120,32390120,Deletion,Pathogenic,7,HIGH,Structural
+492861,DMD,X,32823369,32823369,single nucleotide variant,Pathogenic,6,HIGH,SNV
+492991,DMD,X,32545195,32545195,Deletion,Pathogenic,7,HIGH,Structural
+493057,DMD,X,32441216,32441216,Deletion,Pathogenic,7,HIGH,Structural
+493204,DMD,X,32573528,32573528,single nucleotide variant,Pathogenic,6,HIGH,SNV
+493433,DMD,X,31836759,31836759,single nucleotide variant,Pathogenic,6,HIGH,SNV
+493437,DMD,X,32454833,32454834,Indel,Pathogenic,6,HIGH,Structural
+493649,DMD,X,32463558,32463562,Deletion,Pathogenic,7,HIGH,Structural
+493864,DMD,X,32809543,32809544,Duplication,Pathogenic,7,HIGH,Structural
+493865,DMD,X,31627820,31627824,Deletion,Pathogenic,7,HIGH,Structural
+493980,DMD,X,31169477,31169477,single nucleotide variant,Pathogenic,6,HIGH,SNV
+495634,DMD,X,32565713,32565717,Deletion,Pathogenic,7,HIGH,Structural
+513225,DMD,X,31875197,31875198,Duplication,Likely pathogenic,6,HIGH,Structural
+514132,DMD,X,31774182,31774183,Duplication,Likely pathogenic,6,HIGH,Structural
+514133,DMD,X,32380517,32380517,single nucleotide variant,Pathogenic,6,HIGH,SNV
+514135,DMD,X,33020138,33020138,single nucleotide variant,Pathogenic,6,HIGH,SNV
+514797,DMD,X,31147517,31147518,Duplication,Pathogenic,7,HIGH,Structural
+514798,DMD,X,31204077,31204077,single nucleotide variant,Pathogenic,6,HIGH,SNV
+514799,DMD,X,31627813,31627813,single nucleotide variant,Pathogenic,6,HIGH,SNV
+534720,DMD,X,31479072,31479072,Deletion,Pathogenic,7,HIGH,Structural
+534742,DMD,X,32216946,32216946,single nucleotide variant,Pathogenic,6,HIGH,SNV
+534762,DMD,X,32463481,32463482,Duplication,Pathogenic,7,HIGH,Structural
+534768,DMD,X,32464594,32464594,single nucleotide variant,Pathogenic,6,HIGH,SNV
+534774,DMD,X,32472163,32472163,single nucleotide variant,Pathogenic,6,HIGH,SNV
+534776,DMD,X,32484946,32484946,single nucleotide variant,Pathogenic,6,HIGH,SNV
+534797,DMD,X,31180482,31180482,single nucleotide variant,Pathogenic,6,HIGH,SNV
+534804,DMD,X,32343271,32343271,single nucleotide variant,Pathogenic,6,HIGH,SNV
+534813,DMD,X,32411754,32411754,single nucleotide variant,Pathogenic,6,HIGH,SNV
+534815,DMD,X,31172375,31172375,Deletion,Pathogenic,7,HIGH,Structural
+534838,DMD,X,32697972,32697973,Duplication,Pathogenic,7,HIGH,Structural
+534843,DMD,X,32699286,32699287,Duplication,Pathogenic,7,HIGH,Structural
+534848,DMD,X,32362847,32362847,single nucleotide variant,Pathogenic,6,HIGH,SNV
+534884,DMD,X,32485084,32485084,Deletion,Pathogenic,7,HIGH,Structural
+534893,DMD,X,32565701,32565701,single nucleotide variant,Pathogenic,6,HIGH,SNV
+534898,DMD,X,32573547,32573547,Deletion,Pathogenic,7,HIGH,Structural
+534941,DMD,X,32823296,32823296,Deletion,Pathogenic,7,HIGH,Structural
+535130,DMD,X,31147289,31147289,single nucleotide variant,Pathogenic,6,HIGH,SNV
+535132,DMD,X,31177964,31178145,Deletion,Pathogenic,7,HIGH,Structural
+535136,DMD,X,31323639,31323639,single nucleotide variant,Pathogenic,6,HIGH,SNV
+535138,DMD,X,31478359,31478360,Duplication,Pathogenic,7,HIGH,Structural
+535140,DMD,X,31627778,31627794,Deletion,Pathogenic,7,HIGH,Structural
+535141,DMD,X,31657989,31657989,single nucleotide variant,Pathogenic,6,HIGH,SNV
+535146,DMD,X,32389518,32389518,single nucleotide variant,Pathogenic,6,HIGH,SNV
+535149,DMD,X,32441284,32441284,Deletion,Pathogenic,7,HIGH,Structural
+535150,DMD,X,32448529,32448529,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+535155,DMD,X,32614419,32614419,single nucleotide variant,Pathogenic,6,HIGH,SNV
+535156,DMD,X,32644171,32644171,single nucleotide variant,Pathogenic,6,HIGH,SNV
+535158,DMD,X,32645038,32645038,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+535160,DMD,X,33211281,33211281,single nucleotide variant,Pathogenic,6,HIGH,SNV
+536551,DMD,X,32345996,32345996,single nucleotide variant,Pathogenic,6,HIGH,SNV
+536552,DMD,X,32365021,32365021,single nucleotide variant,Pathogenic,6,HIGH,SNV
+536553,DMD,X,32518043,32518043,single nucleotide variant,Pathogenic,6,HIGH,SNV
+536554,DMD,X,32816530,32816530,Indel,Pathogenic,6,HIGH,Structural
+537049,DMD,X,32595757,32595757,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+537559,DMD,X,31729630,31729630,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+572399,DMD,X,31348619,31348619,single nucleotide variant,Pathogenic,6,HIGH,SNV
+572419,DMD,X,31820032,31820032,single nucleotide variant,Pathogenic,6,HIGH,SNV
+572421,DMD,X,31820037,31820037,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+572436,DMD,X,32346041,32346042,Deletion,Pathogenic,7,HIGH,Structural
+572440,DMD,X,32468640,32468640,single nucleotide variant,Pathogenic,6,HIGH,SNV
+572454,DMD,X,32595782,32595782,Deletion,Pathogenic,7,HIGH,Structural
+573781,DMD,X,31323597,31323597,single nucleotide variant,Pathogenic,6,HIGH,SNV
+573800,DMD,X,32448563,32448563,single nucleotide variant,Pathogenic,6,HIGH,SNV
+573826,DMD,X,32573830,32573830,single nucleotide variant,Pathogenic,6,HIGH,SNV
+574716,DMD,X,32809612,32809612,single nucleotide variant,Pathogenic,6,HIGH,SNV
+574721,DMD,X,32849772,32849773,Duplication,Pathogenic/Likely pathogenic,7,HIGH,Structural
+575389,DMD,X,31478996,31478996,single nucleotide variant,Pathogenic,6,HIGH,SNV
+575396,DMD,X,32346069,32346070,Duplication,Pathogenic,7,HIGH,Structural
+575398,DMD,X,32364712,32364712,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+575400,DMD,X,32448500,32448500,single nucleotide variant,Pathogenic,6,HIGH,SNV
+575401,DMD,X,32448639,32448639,single nucleotide variant,Pathogenic,6,HIGH,SNV
+575404,DMD,X,32645107,32645107,single nucleotide variant,Pathogenic,6,HIGH,SNV
+575405,DMD,X,32697912,32697912,single nucleotide variant,Pathogenic,6,HIGH,SNV
+575406,DMD,X,32699172,32701120,Deletion,Pathogenic,7,HIGH,Structural
+577955,DMD,X,31169450,31169450,single nucleotide variant,Pathogenic,6,HIGH,SNV
+577959,DMD,X,32380597,32380597,single nucleotide variant,Pathogenic,6,HIGH,SNV
+577961,DMD,X,32441297,32441297,single nucleotide variant,Pathogenic,6,HIGH,SNV
+577963,DMD,X,32454661,32454661,single nucleotide variant,Pathogenic,6,HIGH,SNV
+577964,DMD,X,32545216,32545216,Deletion,Pathogenic,7,HIGH,Structural
+577965,DMD,X,32849814,32849814,single nucleotide variant,Pathogenic,6,HIGH,SNV
+578592,DMD,X,32463513,32463513,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+581847,DMD,X,32389533,32389533,single nucleotide variant,Pathogenic,6,HIGH,SNV
+583665,DMD,X,31478268,31478268,single nucleotide variant,Pathogenic,6,HIGH,SNV
+584085,DMD,X,32343140,32343144,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+584095,DMD,X,32573797,32573797,single nucleotide variant,Pathogenic,6,HIGH,SNV
+584264,DMD,X,32411834,32411834,Deletion,Pathogenic,7,HIGH,Structural
+584285,DMD,X,31203960,31203960,single nucleotide variant,Pathogenic,6,HIGH,SNV
+584359,DMD,X,32464642,32464642,single nucleotide variant,Pathogenic,6,HIGH,SNV
+584360,DMD,X,32518104,32518105,Duplication,Pathogenic,7,HIGH,Structural
+584391,DMD,X,32348483,32348483,single nucleotide variant,Pathogenic,6,HIGH,SNV
+584392,DMD,X,31658007,31658007,single nucleotide variant,Pathogenic,6,HIGH,SNV
+584546,DMD,X,32348443,32348464,Deletion,Pathogenic,7,HIGH,Structural
+584785,DMD,X,32816475,32816476,Deletion,Pathogenic,7,HIGH,Structural
+584786,DMD,X,32342155,32342155,single nucleotide variant,Pathogenic,6,HIGH,SNV
+584878,DMD,X,32844782,32844782,single nucleotide variant,Pathogenic,6,HIGH,SNV
+584879,DMD,X,32310227,32310227,Deletion,Pathogenic,7,HIGH,Structural
+584960,DMD,X,31627829,31627829,Deletion,Pathogenic,7,HIGH,Structural
+585311,DMD,X,32345966,32345966,single nucleotide variant,Pathogenic,6,HIGH,SNV
+586015,DMD,X,31507280,31507280,single nucleotide variant,Pathogenic,6,HIGH,SNV
+586056,DMD,X,32472199,32472199,Deletion,Pathogenic,7,HIGH,Structural
+586214,DMD,X,32699111,32699111,single nucleotide variant,Pathogenic,6,HIGH,SNV
+586215,DMD,X,32438389,32438389,single nucleotide variant,Pathogenic,6,HIGH,SNV
+586558,DMD,X,32380568,32380569,Deletion,Pathogenic,7,HIGH,Structural
+586584,DMD,X,32545198,32545198,Deletion,Pathogenic,7,HIGH,Structural
+586903,DMD,X,31968373,31968373,single nucleotide variant,Pathogenic,6,HIGH,SNV
+586904,DMD,X,32454765,32454765,single nucleotide variant,Pathogenic,6,HIGH,SNV
+586905,DMD,X,32491343,32491343,single nucleotide variant,Pathogenic,6,HIGH,SNV
+586906,DMD,X,32645051,32645051,single nucleotide variant,Pathogenic,6,HIGH,SNV
+586977,DMD,X,32573848,32573848,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+587014,DMD,X,31204041,31204041,single nucleotide variant,Pathogenic,6,HIGH,SNV
+587411,DMD,X,32310174,32310174,single nucleotide variant,Pathogenic,6,HIGH,SNV
+587474,DMD,X,32343193,32343193,Deletion,Pathogenic,7,HIGH,Structural
+587864,DMD,X,31178807,31178807,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+587983,DMD,X,32573569,32573570,Duplication,Pathogenic,7,HIGH,Structural
+587993,DMD,X,32565715,32565716,Deletion,Pathogenic,7,HIGH,Structural
+588072,DMD,X,32464604,32464605,Duplication,Pathogenic,7,HIGH,Structural
+588113,DMD,X,32343175,32343176,Duplication,Pathogenic,7,HIGH,Structural
+588349,DMD,X,32573829,32573829,single nucleotide variant,Pathogenic,6,HIGH,SNV
+588695,DMD,X,32699166,32699167,Deletion,Pathogenic,7,HIGH,Structural
+588752,DMD,X,31932193,31932193,single nucleotide variant,Pathogenic,6,HIGH,SNV
+589774,DMD,X,32463497,32463497,single nucleotide variant,Pathogenic,6,HIGH,SNV
+610240,DMD,X,31206597,31206597,single nucleotide variant,Pathogenic,6,HIGH,SNV
+610241,DMD,X,31323642,31323642,Deletion,Pathogenic,7,HIGH,Structural
+610242,DMD,X,31496811,31496811,single nucleotide variant,Pathogenic,6,HIGH,SNV
+610243,DMD,X,31929634,31929634,single nucleotide variant,Pathogenic,6,HIGH,SNV
+610244,DMD,X,32287543,32287543,single nucleotide variant,Pathogenic,6,HIGH,SNV
+610247,DMD,X,32441245,32441245,single nucleotide variant,Pathogenic,6,HIGH,SNV
+610248,DMD,X,32573811,32573811,single nucleotide variant,Pathogenic,6,HIGH,SNV
+611943,DMD,X,32364654,32364654,single nucleotide variant,Pathogenic,6,HIGH,SNV
+611944,DMD,X,32386438,32386438,single nucleotide variant,Pathogenic,6,HIGH,SNV
+623080,DMD,X,32573624,32573624,Deletion,Pathogenic,7,HIGH,Structural
+626382,DMD,X,31182563,31182563,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+649949,DMD,X,31147307,31147307,single nucleotide variant,Pathogenic,6,HIGH,SNV
+649950,DMD,X,31178710,31178710,single nucleotide variant,Pathogenic,6,HIGH,SNV
+649952,DMD,X,31209593,31209593,Deletion,Pathogenic,7,HIGH,Structural
+649954,DMD,X,31348625,31348625,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+649956,DMD,X,31444573,31444573,Deletion,Pathogenic,7,HIGH,Structural
+649958,DMD,X,31478162,31478162,single nucleotide variant,Pathogenic,6,HIGH,SNV
+649965,DMD,X,31729674,31729675,Duplication,Pathogenic/Likely pathogenic,7,HIGH,Structural
+649966,DMD,X,31774048,31774048,single nucleotide variant,Pathogenic,6,HIGH,SNV
+649967,DMD,X,31774102,31774102,single nucleotide variant,Pathogenic,6,HIGH,SNV
+649969,DMD,X,31875220,31875220,single nucleotide variant,Pathogenic,6,HIGH,SNV
+649970,DMD,X,31875229,31875238,Deletion,Pathogenic,7,HIGH,Structural
+649985,DMD,X,32386373,32386374,Duplication,Pathogenic,7,HIGH,Structural
+649986,DMD,X,32389586,32389586,single nucleotide variant,Pathogenic,6,HIGH,SNV
+649998,DMD,X,32472244,32472244,single nucleotide variant,Pathogenic,6,HIGH,SNV
+650001,DMD,X,32485018,32485018,single nucleotide variant,Pathogenic,6,HIGH,SNV
+650015,DMD,X,32614434,32614434,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+650016,DMD,X,32644207,32644208,Duplication,Pathogenic,7,HIGH,Structural
+650020,DMD,X,32809526,32809526,single nucleotide variant,Pathogenic,6,HIGH,SNV
+650022,DMD,X,32816620,32816621,Duplication,Pathogenic,7,HIGH,Structural
+650024,DMD,X,32823346,32823358,Deletion,Pathogenic,7,HIGH,Structural
+650027,DMD,X,33020194,33020198,Deletion,Pathogenic,7,HIGH,Structural
+650028,DMD,X,33211284,33211284,Deletion,Pathogenic,7,HIGH,Structural
+653452,DMD,X,32844861,32844861,single nucleotide variant,Pathogenic,6,HIGH,SNV
+653519,DMD,X,32573639,32573639,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+653520,DMD,X,32699111,32699111,single nucleotide variant,Pathogenic,6,HIGH,SNV
+653783,DMD,X,31209496,31209496,single nucleotide variant,Pathogenic,6,HIGH,SNV
+677126,DMD,X,31478243,31478243,single nucleotide variant,Pathogenic,6,HIGH,SNV
+677273,DMD,X,31729711,31729711,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792254,DMD,X,31147437,31147438,Duplication,Pathogenic,7,HIGH,Structural
+792256,DMD,X,31169567,31169567,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+792257,DMD,X,31173563,31173563,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792258,DMD,X,31177970,31177971,Duplication,Pathogenic,7,HIGH,Structural
+792259,DMD,X,31178806,31178806,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792260,DMD,X,31180379,31180379,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792261,DMD,X,31182740,31182741,Duplication,Likely pathogenic,6,HIGH,Structural
+792263,DMD,X,31182761,31182762,Deletion,Pathogenic,7,HIGH,Structural
+792264,DMD,X,31182804,31182825,Deletion,Pathogenic,7,HIGH,Structural
+792265,DMD,X,31182844,31182844,Deletion,Pathogenic,7,HIGH,Structural
+792266,DMD,X,31182906,31182906,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792268,DMD,X,31204038,31204038,Deletion,Pathogenic,7,HIGH,Structural
+792270,DMD,X,31206579,31206580,Duplication,Likely pathogenic,6,HIGH,Structural
+792271,DMD,X,31206669,31206669,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+792272,DMD,X,31209497,31209497,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792274,DMD,X,31209681,31209681,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792275,DMD,X,31223064,31223064,Deletion,Pathogenic,7,HIGH,Structural
+792278,DMD,X,31348633,31348634,Insertion,Pathogenic,6,HIGH,Structural
+792279,DMD,X,31444543,31444543,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792280,DMD,X,31478105,31478105,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792281,DMD,X,31478120,31478120,Deletion,Pathogenic,7,HIGH,Structural
+792282,DMD,X,31478226,31478226,Deletion,Pathogenic,7,HIGH,Structural
+792283,DMD,X,31478246,31478246,Deletion,Pathogenic,7,HIGH,Structural
+792284,DMD,X,31478297,31478297,Deletion,Pathogenic,7,HIGH,Structural
+792285,DMD,X,31478299,31478299,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792286,DMD,X,31478312,31478312,Deletion,Pathogenic,7,HIGH,Structural
+792288,DMD,X,31478376,31478376,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792290,DMD,X,31479082,31479082,Deletion,Pathogenic,7,HIGH,Structural
+792291,DMD,X,31496875,31496875,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792292,DMD,X,31496884,31496884,Deletion,Pathogenic,7,HIGH,Structural
+792293,DMD,X,31496918,31496918,Deletion,Pathogenic,7,HIGH,Structural
+792294,DMD,X,31496945,31496945,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792295,DMD,X,31507345,31507345,Deletion,Pathogenic,7,HIGH,Structural
+792296,DMD,X,31507372,31507372,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792297,DMD,X,31507393,31507393,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792298,DMD,X,31627744,31627744,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792299,DMD,X,31627744,31627745,Duplication,Pathogenic,7,HIGH,Structural
+792300,DMD,X,31657989,31657989,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792301,DMD,X,31679373,31679373,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792302,DMD,X,31679374,31679374,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+792303,DMD,X,31679388,31679389,Duplication,Pathogenic,7,HIGH,Structural
+792304,DMD,X,31679530,31679530,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792305,DMD,X,31679542,31679542,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792306,DMD,X,31729727,31729727,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792307,DMD,X,31819974,31819974,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792308,DMD,X,31819974,31819974,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+792309,DMD,X,31875187,31875187,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792310,DMD,X,31875218,31875218,Deletion,Pathogenic,7,HIGH,Structural
+792311,DMD,X,31875257,31875257,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792312,DMD,X,31875258,31875258,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792313,DMD,X,31875259,31875259,Deletion,Pathogenic,7,HIGH,Structural
+792314,DMD,X,31875374,31875374,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792315,DMD,X,31875375,31875375,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792316,DMD,X,31932082,31932082,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792317,DMD,X,31932088,31932088,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792318,DMD,X,31968342,31968343,Deletion,Pathogenic,7,HIGH,Structural
+792320,DMD,X,32216989,32216990,Deletion,Pathogenic,7,HIGH,Structural
+792321,DMD,X,32216997,32216997,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792322,DMD,X,32216998,32216998,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792323,DMD,X,32217054,32217054,Deletion,Pathogenic,7,HIGH,Structural
+792324,DMD,X,32287668,32287668,Deletion,Pathogenic,7,HIGH,Structural
+792325,DMD,X,32310176,32310176,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792326,DMD,X,32342200,32342201,Duplication,Pathogenic,7,HIGH,Structural
+792327,DMD,X,32343184,32343184,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792328,DMD,X,32343183,32343184,Duplication,Pathogenic,7,HIGH,Structural
+792329,DMD,X,32343237,32343237,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792330,DMD,X,32348478,32348478,Deletion,Pathogenic,7,HIGH,Structural
+792331,DMD,X,32348496,32348496,Deletion,Pathogenic,7,HIGH,Structural
+792333,DMD,X,32362858,32362858,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792334,DMD,X,32362946,32362946,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792335,DMD,X,32364680,32364680,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792336,DMD,X,32365065,32365065,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792338,DMD,X,32380662,32380662,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792340,DMD,X,32380671,32380671,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792341,DMD,X,32386324,32386324,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792342,DMD,X,32386444,32386448,Deletion,Pathogenic,7,HIGH,Structural
+792343,DMD,X,32389526,32389542,Deletion,Pathogenic,7,HIGH,Structural
+792344,DMD,X,32389581,32389581,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+792345,DMD,X,32389596,32389596,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792346,DMD,X,32389667,32389667,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792347,DMD,X,32389668,32389669,Duplication,Pathogenic,7,HIGH,Structural
+792348,DMD,X,32390088,32390088,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792349,DMD,X,32390100,32390100,Deletion,Pathogenic,7,HIGH,Structural
+792350,DMD,X,32390106,32390109,Deletion,Pathogenic,7,HIGH,Structural
+792351,DMD,X,32390121,32390121,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792354,DMD,X,32438332,32438332,Deletion,Pathogenic,7,HIGH,Structural
+792355,DMD,X,32441258,32441258,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792356,DMD,X,32441306,32441306,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792357,DMD,X,32448545,32448545,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792358,DMD,X,32448603,32448603,Deletion,Pathogenic,7,HIGH,Structural
+792360,DMD,X,32454661,32454661,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792362,DMD,X,32454729,32454732,Deletion,Pathogenic,7,HIGH,Structural
+792363,DMD,X,32454805,32454805,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792364,DMD,X,32463575,32463576,Deletion,Pathogenic,7,HIGH,Structural
+792365,DMD,X,32464605,32464605,Deletion,Pathogenic,7,HIGH,Structural
+792366,DMD,X,32464669,32464669,Deletion,Pathogenic,7,HIGH,Structural
+792367,DMD,X,32468502,32468503,Duplication,Pathogenic,7,HIGH,Structural
+792368,DMD,X,32468549,32468550,Deletion,Pathogenic,7,HIGH,Structural
+792369,DMD,X,32468647,32468647,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792370,DMD,X,32468700,32468700,Deletion,Pathogenic,7,HIGH,Structural
+792371,DMD,X,32472260,32472260,Deletion,Pathogenic,7,HIGH,Structural
+792374,DMD,X,32485014,32485014,Deletion,Pathogenic,7,HIGH,Structural
+792375,DMD,X,32485027,32485028,Duplication,Likely pathogenic,6,HIGH,Structural
+792376,DMD,X,32485080,32485080,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792377,DMD,X,32491276,32491276,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792378,DMD,X,32491321,32491327,Deletion,Pathogenic,7,HIGH,Structural
+792379,DMD,X,32491370,32491370,Deletion,Likely pathogenic,6,HIGH,Structural
+792382,DMD,X,32491438,32491438,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792383,DMD,X,32491451,32491451,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792384,DMD,X,32491457,32491457,Deletion,Pathogenic,7,HIGH,Structural
+792385,DMD,X,32491492,32491492,Deletion,Pathogenic,7,HIGH,Structural
+792386,DMD,X,32501754,32501754,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792387,DMD,X,32517996,32518013,Deletion,Pathogenic,7,HIGH,Structural
+792388,DMD,X,32518132,32518132,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792389,DMD,X,32545213,32545213,Deletion,Pathogenic,7,HIGH,Structural
+792390,DMD,X,32545226,32545226,Deletion,Pathogenic,7,HIGH,Structural
+792391,DMD,X,32545262,32545263,Duplication,Pathogenic,7,HIGH,Structural
+792392,DMD,X,32565728,32565728,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792393,DMD,X,32565800,32565800,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+792394,DMD,X,32573550,32573551,Duplication,Pathogenic,7,HIGH,Structural
+792395,DMD,X,32573554,32573554,Deletion,Pathogenic,7,HIGH,Structural
+792396,DMD,X,32573565,32573565,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792397,DMD,X,32573592,32573592,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792398,DMD,X,32573607,32573608,Duplication,Pathogenic,7,HIGH,Structural
+792399,DMD,X,32573781,32573782,Duplication,Pathogenic,7,HIGH,Structural
+792402,DMD,X,32644315,32644315,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792403,DMD,X,32644966,32644966,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792404,DMD,X,32644969,32644969,Deletion,Pathogenic,7,HIGH,Structural
+792405,DMD,X,32644984,32644984,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+792406,DMD,X,32645115,32645115,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792407,DMD,X,32645142,32645142,Deletion,Pathogenic,7,HIGH,Structural
+792408,DMD,X,32645153,32645153,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792409,DMD,X,32697991,32697991,Deletion,Pathogenic,7,HIGH,Structural
+792410,DMD,X,32699121,32699121,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792411,DMD,X,32699168,32699169,Duplication,Pathogenic,7,HIGH,Structural
+792412,DMD,X,32699234,32699234,Deletion,Pathogenic,7,HIGH,Structural
+792413,DMD,X,32699250,32699250,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792414,DMD,X,32699277,32699277,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792415,DMD,X,32809505,32809506,Duplication,Pathogenic,7,HIGH,Structural
+792416,DMD,X,32809570,32809570,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792418,DMD,X,32816545,32816545,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792419,DMD,X,32816554,32816554,Deletion,Pathogenic,7,HIGH,Structural
+792421,DMD,X,32823850,32823850,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792423,DMD,X,32844782,32844783,Duplication,Pathogenic,7,HIGH,Structural
+792424,DMD,X,32844851,32844851,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+792426,DMD,X,33020125,33020139,Deletion,Pathogenic,7,HIGH,Structural
+792427,DMD,X,33020138,33020138,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792428,DMD,X,33020174,33020174,Deletion,Pathogenic,7,HIGH,Structural
+792429,DMD,X,33020179,33020179,Deletion,Pathogenic,7,HIGH,Structural
+792430,DMD,X,33020193,33020193,Deletion,Pathogenic,7,HIGH,Structural
+792431,DMD,X,33211277,33211277,single nucleotide variant,Pathogenic,6,HIGH,SNV
+792432,DMD,X,33211281,33211281,Deletion,Pathogenic,7,HIGH,Structural
+792688,DMD,X,32491369,32491369,single nucleotide variant,Pathogenic,6,HIGH,SNV
+793885,DMD,X,32348466,32348467,Duplication,Pathogenic,7,HIGH,Structural
+793886,DMD,X,32573628,32573629,Duplication,Pathogenic,7,HIGH,Structural
+794085,DMD,X,32464585,32464585,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+794086,DMD,X,32564736,32565721,Deletion,Pathogenic,7,HIGH,Structural
+794087,DMD,X,33020137,33020137,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+798285,DMD,X,32573538,32573568,Deletion,Likely pathogenic,6,HIGH,Structural
+801746,DMD,X,31172408,31172409,Duplication,Likely pathogenic,6,HIGH,Structural
+806193,DMD,X,31261009,31261010,Duplication,Pathogenic,7,HIGH,Structural
+806194,DMD,X,31444525,31444532,Deletion,Pathogenic,7,HIGH,Structural
+806195,DMD,X,31507309,31507309,single nucleotide variant,Pathogenic,6,HIGH,SNV
+806196,DMD,X,31679476,31679476,Deletion,Pathogenic,7,HIGH,Structural
+806197,DMD,X,32386414,32386415,Duplication,Pathogenic,7,HIGH,Structural
+806198,DMD,X,32454786,32454787,Deletion,Pathogenic,7,HIGH,Structural
+806199,DMD,X,32573755,32573756,Duplication,Pathogenic,7,HIGH,Structural
+806200,DMD,X,32644139,32644140,Duplication,Pathogenic,7,HIGH,Structural
+806201,DMD,X,32644193,32644193,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+849927,DMD,X,31173569,31173570,Duplication,Pathogenic,7,HIGH,Structural
+849929,DMD,X,31177946,31177946,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+849930,DMD,X,31177967,31177967,Deletion,Pathogenic,7,HIGH,Structural
+849935,DMD,X,31182860,31182860,single nucleotide variant,Pathogenic,6,HIGH,SNV
+849938,DMD,X,31209629,31209629,Deletion,Pathogenic,7,HIGH,Structural
+849941,DMD,X,31478222,31478222,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+849944,DMD,X,31479025,31479025,single nucleotide variant,Pathogenic,6,HIGH,SNV
+849945,DMD,X,31479051,31479055,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+849947,DMD,X,31627676,31627676,single nucleotide variant,Pathogenic,6,HIGH,SNV
+849951,DMD,X,31774124,31774124,single nucleotide variant,Pathogenic,6,HIGH,SNV
+849953,DMD,X,31929607,31929607,single nucleotide variant,Pathogenic,6,HIGH,SNV
+849955,DMD,X,31932220,31932220,single nucleotide variant,Pathogenic,6,HIGH,SNV
+849956,DMD,X,31968342,31968342,Deletion,Pathogenic,7,HIGH,Structural
+849958,DMD,X,31968479,31968479,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+849959,DMD,X,32216931,32216931,single nucleotide variant,Pathogenic,6,HIGH,SNV
+849973,DMD,X,32365130,32365131,Deletion,Pathogenic,7,HIGH,Structural
+849985,DMD,X,32463524,32463524,Deletion,Pathogenic,7,HIGH,Structural
+849991,DMD,X,32491353,32491353,Deletion,Pathogenic,7,HIGH,Structural
+849994,DMD,X,32518073,32518073,single nucleotide variant,Pathogenic,6,HIGH,SNV
+849999,DMD,X,32573746,32573746,Deletion,Pathogenic,7,HIGH,Structural
+850014,DMD,X,32816589,32816590,Duplication,Pathogenic,7,HIGH,Structural
+850015,DMD,X,32849736,32849736,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+851966,DMD,X,32472310,32472310,single nucleotide variant,Pathogenic,6,HIGH,SNV
+852495,DMD,X,31177956,31178145,Deletion,Pathogenic,7,HIGH,Structural
+852500,DMD,X,32287527,32287527,single nucleotide variant,Pathogenic,6,HIGH,SNV
+852503,DMD,X,32441177,32441178,Duplication,Pathogenic,7,HIGH,Structural
+852507,DMD,X,32463596,32463596,single nucleotide variant,Pathogenic,6,HIGH,SNV
+852513,DMD,X,32844862,32844862,single nucleotide variant,Pathogenic,6,HIGH,SNV
+853038,DMD,X,31147273,31147273,single nucleotide variant,Pathogenic,6,HIGH,SNV
+858756,DMD,X,31932229,31932229,single nucleotide variant,Pathogenic,6,HIGH,SNV
+905736,DMD,X,31478280,31478287,Deletion,Pathogenic,7,HIGH,Structural
+905810,DMD,X,32389617,32389617,single nucleotide variant,Pathogenic,6,HIGH,SNV
+905811,DMD,X,32644180,32644180,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+920010,DMD,X,31178681,31178682,Duplication,Pathogenic,7,HIGH,Structural
+920012,DMD,X,32389644,32389644,Deletion,Pathogenic,7,HIGH,Structural
+921011,DMD,X,31929619,31929619,single nucleotide variant,Pathogenic,6,HIGH,SNV
+929687,DMD,X,31182844,31182844,single nucleotide variant,Pathogenic,6,HIGH,SNV
+929693,DMD,X,31496940,31496940,Deletion,Pathogenic,7,HIGH,Structural
+929695,DMD,X,31932213,31932213,Deletion,Pathogenic,7,HIGH,Structural
+929696,DMD,X,32287616,32287616,Deletion,Pathogenic,7,HIGH,Structural
+929698,DMD,X,32346077,32346077,single nucleotide variant,Pathogenic,6,HIGH,SNV
+929709,DMD,X,32491460,32491460,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+929711,DMD,X,32518047,32518047,Deletion,Pathogenic,7,HIGH,Structural
+929714,DMD,X,32816510,32816510,single nucleotide variant,Pathogenic,6,HIGH,SNV
+929716,DMD,X,32823330,32823331,Duplication,Pathogenic,7,HIGH,Structural
+929717,DMD,X,33020144,33020144,Deletion,Pathogenic,7,HIGH,Structural
+929718,DMD,X,33211283,33211284,Deletion,Pathogenic,7,HIGH,Structural
+939552,DMD,X,31679511,31679511,single nucleotide variant,Pathogenic,6,HIGH,SNV
+939553,DMD,X,31679527,31679527,single nucleotide variant,Pathogenic,6,HIGH,SNV
+939554,DMD,X,31836738,31836739,Duplication,Pathogenic,7,HIGH,Structural
+939559,DMD,X,32343220,32343220,single nucleotide variant,Pathogenic,6,HIGH,SNV
+939565,DMD,X,32386384,32386384,single nucleotide variant,Pathogenic,6,HIGH,SNV
+939571,DMD,X,32438255,32438255,single nucleotide variant,Pathogenic,6,HIGH,SNV
+939573,DMD,X,32472187,32472187,single nucleotide variant,Pathogenic,6,HIGH,SNV
+939575,DMD,X,32491459,32491459,single nucleotide variant,Pathogenic,6,HIGH,SNV
+939579,DMD,X,32565857,32565857,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+939581,DMD,X,32645137,32645137,single nucleotide variant,Pathogenic,6,HIGH,SNV
+939583,DMD,X,32849730,32849731,Duplication,Pathogenic,7,HIGH,Structural
+941309,DMD,X,32468497,32468497,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+951735,DMD,X,31146399,31146399,single nucleotide variant,Pathogenic,6,HIGH,SNV
+951738,DMD,X,31323600,31323603,Deletion,Pathogenic,7,HIGH,Structural
+951748,DMD,X,31932138,31932138,Deletion,Pathogenic,7,HIGH,Structural
+951754,DMD,X,32365142,32365142,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+951755,DMD,X,32365148,32365148,single nucleotide variant,Pathogenic,6,HIGH,SNV
+951758,DMD,X,32448612,32448612,Deletion,Pathogenic,7,HIGH,Structural
+951763,DMD,X,32491281,32491282,Duplication,Pathogenic,7,HIGH,Structural
+951764,DMD,X,32491390,32491391,Duplication,Pathogenic,7,HIGH,Structural
+951767,DMD,X,32644167,32644168,Duplication,Pathogenic,7,HIGH,Structural
+951771,DMD,X,32823387,32823387,Deletion,Pathogenic,7,HIGH,Structural
+959246,DMD,X,31679395,31679395,single nucleotide variant,Pathogenic,6,HIGH,SNV
+959249,DMD,X,31729713,31729714,Duplication,Pathogenic,7,HIGH,Structural
+959269,DMD,X,32565839,32565839,single nucleotide variant,Pathogenic,6,HIGH,SNV
+959275,DMD,X,32614428,32614428,single nucleotide variant,Pathogenic,6,HIGH,SNV
+959276,DMD,X,32644225,32644225,single nucleotide variant,Pathogenic,6,HIGH,SNV
+960379,DMD,X,31679587,31679587,single nucleotide variant,Pathogenic,6,HIGH,SNV
+960381,DMD,X,32472162,32472162,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+960984,DMD,X,32454660,32454660,single nucleotide variant,Pathogenic,6,HIGH,SNV
+961902,DMD,X,32645026,32645026,single nucleotide variant,Pathogenic,6,HIGH,SNV
+963398,DMD,X,32699132,32699132,single nucleotide variant,Pathogenic,6,HIGH,SNV
+964606,DMD,X,32345999,32345999,Deletion,Likely pathogenic,6,HIGH,Structural
+965781,DMD,X,31172377,31172378,Duplication,Likely pathogenic,6,HIGH,Structural
+966176,DMD,X,31479105,31479105,single nucleotide variant,Pathogenic,6,HIGH,SNV
+969272,DMD,X,32595850,32595850,Deletion,Likely pathogenic,6,HIGH,Structural
+970147,DMD,X,32438330,32438330,single nucleotide variant,Pathogenic,6,HIGH,SNV
+970409,DMD,X,32386467,32386467,single nucleotide variant,Pathogenic,6,HIGH,SNV
+972409,DMD,X,31444551,31444551,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+972420,DMD,X,32342228,32342228,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+972421,DMD,X,32348471,32348471,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+972425,DMD,X,32365066,32365066,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+972433,DMD,X,32454808,32454808,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+972437,DMD,X,32595858,32595858,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+972511,DMD,X,32380515,32380515,single nucleotide variant,Pathogenic,6,HIGH,SNV
+972512,DMD,X,32472168,32472168,single nucleotide variant,Pathogenic,6,HIGH,SNV
+972523,DMD,X,31169587,31169587,Deletion,Pathogenic,7,HIGH,Structural
+972524,DMD,X,32454775,32454775,single nucleotide variant,Pathogenic,6,HIGH,SNV
+972525,DMD,X,32501787,32501787,single nucleotide variant,Pathogenic,6,HIGH,SNV
+972526,DMD,X,31729672,31729673,Deletion,Pathogenic,7,HIGH,Structural
+972762,DMD,X,32342210,32342210,single nucleotide variant,Pathogenic,6,HIGH,SNV
+972763,DMD,X,32573777,32573777,Deletion,Likely pathogenic,6,HIGH,Structural
+972764,DMD,X,31679479,31679479,single nucleotide variant,Pathogenic,6,HIGH,SNV
+972765,DMD,X,32380681,32380681,single nucleotide variant,Pathogenic,6,HIGH,SNV
+972766,DMD,X,33020188,33020188,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+972767,DMD,X,32699140,32699140,Deletion,Likely pathogenic,6,HIGH,Structural
+972768,DMD,X,32849782,32849783,Duplication,Pathogenic,7,HIGH,Structural
+974567,DMD,X,32287566,32287566,Deletion,Likely pathogenic,6,HIGH,Structural
+977302,DMD,X,32346008,32346008,single nucleotide variant,Pathogenic,6,HIGH,SNV
+977393,DMD,X,32390144,32390144,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+982336,DMD,X,31929640,31929640,single nucleotide variant,Pathogenic,6,HIGH,SNV
+982340,DMD,X,32644214,32644214,single nucleotide variant,Pathogenic,6,HIGH,SNV
+984017,DMD,X,32346053,32346053,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+985883,DMD,X,32412180,32412180,Deletion,Pathogenic,7,HIGH,Structural
+985884,DMD,X,32472193,32472193,Deletion,Pathogenic,7,HIGH,Structural
+985885,DMD,X,32573629,32573629,Deletion,Pathogenic,7,HIGH,Structural
+1056773,DMD,X,31261018,31261018,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1056775,DMD,X,32463436,32463457,Deletion,Likely pathogenic,6,HIGH,Structural
+1056776,DMD,X,32645154,32645154,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065328,DMD,X,31147429,31147430,Duplication,Pathogenic,7,HIGH,Structural
+1065329,DMD,X,31169571,31169571,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1065330,DMD,X,31177969,31177970,Duplication,Pathogenic,7,HIGH,Structural
+1065331,DMD,X,31180456,31180456,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+1065332,DMD,X,31206607,31206607,Deletion,Pathogenic,7,HIGH,Structural
+1065333,DMD,X,31209604,31209604,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+1065334,DMD,X,31209646,31209646,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065335,DMD,X,31478178,31478190,Deletion,Pathogenic,7,HIGH,Structural
+1065336,DMD,X,31478298,31478298,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065337,DMD,X,31496844,31496844,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065338,DMD,X,31496914,31496914,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065339,DMD,X,31496919,31496919,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065340,DMD,X,31679425,31679425,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065341,DMD,X,31679567,31679567,Deletion,Pathogenic,7,HIGH,Structural
+1065342,DMD,X,31774053,31774053,Deletion,Pathogenic,7,HIGH,Structural
+1065344,DMD,X,31875375,31875375,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065345,DMD,X,31929668,31929668,Deletion,Pathogenic,7,HIGH,Structural
+1065346,DMD,X,31932165,31932165,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065347,DMD,X,31968349,31968349,Deletion,Pathogenic,7,HIGH,Structural
+1065348,DMD,X,31968425,31968425,Deletion,Pathogenic,7,HIGH,Structural
+1065349,DMD,X,32287565,32287565,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065350,DMD,X,32287673,32287673,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065351,DMD,X,32348450,32348450,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065352,DMD,X,32365181,32365181,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065353,DMD,X,32380578,32380578,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065354,DMD,X,32389499,32389499,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065355,DMD,X,32389605,32389605,Deletion,Pathogenic,7,HIGH,Structural
+1065356,DMD,X,32389635,32389635,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065357,DMD,X,32411814,32411814,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065358,DMD,X,32411838,32411838,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065361,DMD,X,32454754,32454754,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065362,DMD,X,32463445,32463445,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065363,DMD,X,32468572,32468572,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065364,DMD,X,32468666,32468666,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065365,DMD,X,32472196,32472196,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065367,DMD,X,32484961,32484962,Deletion,Pathogenic,7,HIGH,Structural
+1065369,DMD,X,32485027,32485027,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065370,DMD,X,32491294,32491294,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065371,DMD,X,32491378,32491378,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065373,DMD,X,32501782,32501782,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065374,DMD,X,32565710,32565711,Duplication,Pathogenic,7,HIGH,Structural
+1065375,DMD,X,32565733,32565733,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065376,DMD,X,32573621,32573621,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065377,DMD,X,32573753,32573753,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065378,DMD,X,32573848,32573848,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065379,DMD,X,32614302,32614302,Deletion,Pathogenic,7,HIGH,Structural
+1065380,DMD,X,32614379,32614383,Deletion,Pathogenic,7,HIGH,Structural
+1065381,DMD,X,32614401,32614402,Duplication,Pathogenic,7,HIGH,Structural
+1065382,DMD,X,32614446,32614446,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065383,DMD,X,32644223,32644223,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065384,DMD,X,32644314,32644315,Deletion,Pathogenic,7,HIGH,Structural
+1065385,DMD,X,32699153,32699153,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065386,DMD,X,32699251,32699251,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+1065387,DMD,X,32809565,32809568,Deletion,Pathogenic,7,HIGH,Structural
+1065388,DMD,X,32809574,32809574,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065389,DMD,X,32816580,32816580,Deletion,Pathogenic,7,HIGH,Structural
+1065390,DMD,X,32816610,32816610,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1065391,DMD,X,32849771,32849772,Duplication,Pathogenic,7,HIGH,Structural
+1065392,DMD,X,32849822,32849822,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1065393,DMD,X,33211281,33211281,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1170378,DMD,X,31479049,31479050,Duplication,Pathogenic,7,HIGH,Structural
+1170379,DMD,X,31507374,31507374,Deletion,Likely pathogenic,6,HIGH,Structural
+1170380,DMD,X,31968377,31968377,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1170381,DMD,X,32346026,32346026,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1170383,DMD,X,32463556,32463557,Duplication,Pathogenic,7,HIGH,Structural
+1170384,DMD,X,32485024,32485024,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1170385,DMD,X,32491315,32491315,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1170386,DMD,X,32501807,32501807,Deletion,Likely pathogenic,6,HIGH,Structural
+1170387,DMD,X,32644273,32644273,Deletion,Likely pathogenic,6,HIGH,Structural
+1170388,DMD,X,32645023,32645030,Deletion,Pathogenic,7,HIGH,Structural
+1182512,DMD,X,31180482,31180482,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1189088,DMD,X,31147484,31147484,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1209983,DMD,X,31836785,31836819,Deletion,Pathogenic,7,HIGH,Structural
+1275313,DMD,X,32380671,32380671,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+1289697,DMD,X,33020161,33020161,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1289708,DMD,X,32823388,32823388,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1310225,DMD,X,32343241,32343241,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312525,DMD,X,32823339,32823339,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1312527,DMD,X,32697923,32697923,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1312528,DMD,X,32645080,32645080,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312530,DMD,X,32645081,32645081,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312538,DMD,X,32565851,32565851,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312542,DMD,X,32518133,32518133,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312543,DMD,X,32501844,32501844,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312544,DMD,X,32501843,32501843,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312550,DMD,X,32472240,32472240,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312552,DMD,X,32463534,32463534,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312553,DMD,X,32463567,32463567,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312556,DMD,X,31260992,31260992,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312560,DMD,X,31323640,31323640,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312562,DMD,X,31348610,31348610,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312565,DMD,X,31444493,31444493,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312577,DMD,X,32454709,32454709,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312602,DMD,X,32343236,32343236,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312609,DMD,X,31774184,31774184,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312611,DMD,X,31875313,31875313,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312618,DMD,X,31679497,31679497,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312622,DMD,X,31627675,31627675,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312625,DMD,X,31507447,31507447,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312628,DMD,X,32573767,32573767,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312629,DMD,X,31182905,31182905,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312630,DMD,X,32816641,32816641,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312633,DMD,X,32464585,32464585,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312634,DMD,X,32216911,32216915,Deletion,Pathogenic,7,HIGH,Structural
+1312637,DMD,X,32823298,32823298,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1312639,DMD,X,32699117,32699117,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312647,DMD,X,32644286,32644286,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312648,DMD,X,32644262,32644262,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312649,DMD,X,32644981,32644981,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312650,DMD,X,32614356,32614356,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312651,DMD,X,32614410,32614410,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1312653,DMD,X,32699198,32699198,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312655,DMD,X,32595795,32595795,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312656,DMD,X,32697927,32697927,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312660,DMD,X,32545229,32545229,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312662,DMD,X,32565766,32565766,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312663,DMD,X,32518024,32518024,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312664,DMD,X,32501836,32501836,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312666,DMD,X,32518087,32518087,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312668,DMD,X,32501770,32501770,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312669,DMD,X,32485053,32485053,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312673,DMD,X,32468524,32468524,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312676,DMD,X,32448620,32448620,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312689,DMD,X,32348456,32348456,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312695,DMD,X,32468686,32468686,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312701,DMD,X,32389500,32389500,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312702,DMD,X,32287533,32287533,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312708,DMD,X,32343227,32343227,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312709,DMD,X,31875211,31875211,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312711,DMD,X,31774065,31774065,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312716,DMD,X,31932121,31932121,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312718,DMD,X,32348425,32348426,Duplication,Pathogenic,7,HIGH,Structural
+1312729,DMD,X,31348562,31348563,Duplication,Pathogenic,7,HIGH,Structural
+1312737,DMD,X,32485080,32485080,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312740,DMD,X,32454827,32454827,Deletion,Pathogenic,7,HIGH,Structural
+1312743,DMD,X,32342144,32342144,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312750,DMD,X,32287683,32287683,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1312755,DMD,X,32380508,32380508,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312757,DMD,X,32346081,32346081,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312761,DMD,X,31968361,31968361,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312762,DMD,X,32343227,32343227,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312765,DMD,X,31679392,31679392,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312767,DMD,X,31627714,31627714,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312768,DMD,X,31478351,31478351,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312769,DMD,X,31496852,31496852,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312772,DMD,X,31729706,31729706,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312776,DMD,X,31323649,31323649,Deletion,Pathogenic,7,HIGH,Structural
+1312781,DMD,X,31182883,31182883,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312786,DMD,X,32441251,32441251,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1312790,DMD,X,32816604,32816604,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312792,DMD,X,32823299,32823299,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312794,DMD,X,32809491,32809491,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312795,DMD,X,32699234,32699234,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312797,DMD,X,32644196,32644196,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312800,DMD,X,32644256,32644256,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312801,DMD,X,32644962,32644962,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312804,DMD,X,32573559,32573559,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312806,DMD,X,32573615,32573615,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312811,DMD,X,32573744,32573744,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312813,DMD,X,32518006,32518006,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312814,DMD,X,32501755,32501755,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312818,DMD,X,32545202,32545202,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312819,DMD,X,32485101,32485101,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312823,DMD,X,32849811,32849811,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312824,DMD,X,32448468,32448468,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312825,DMD,X,32463438,32463438,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312828,DMD,X,32389520,32389520,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312835,DMD,X,32468574,32468574,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312839,DMD,X,32464690,32464690,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312841,DMD,X,31180379,31180379,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312842,DMD,X,31177935,31177938,Deletion,Pathogenic,7,HIGH,Structural
+1312843,DMD,X,32518030,32518030,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312844,DMD,X,32380658,32380658,Deletion,Pathogenic,7,HIGH,Structural
+1312845,DMD,X,31178712,31178715,Deletion,Pathogenic,7,HIGH,Structural
+1312846,DMD,X,32365043,32365043,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312847,DMD,X,32448471,32448471,Deletion,Pathogenic,7,HIGH,Structural
+1312848,DMD,X,32844839,32844839,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312850,DMD,X,32389665,32389665,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312851,DMD,X,32518006,32518006,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312852,DMD,X,32491450,32491450,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312855,DMD,X,31180368,31180368,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312859,DMD,X,32849751,32849751,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312860,DMD,X,33211302,33211302,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312864,DMD,X,32809593,32809593,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312868,DMD,X,32809612,32809612,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312870,DMD,X,32595849,32595849,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312873,DMD,X,32614311,32614311,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312880,DMD,X,32454749,32454749,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312882,DMD,X,32454721,32454721,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312883,DMD,X,32472163,32472163,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312896,DMD,X,32380665,32380665,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312904,DMD,X,32463595,32463595,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312909,DMD,X,32310164,32310164,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312910,DMD,X,32287581,32287581,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312912,DMD,X,32287560,32287560,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312913,DMD,X,32216984,32216984,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312919,DMD,X,31875337,31875337,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312931,DMD,X,32518019,32518019,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312934,DMD,X,31182799,31182799,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312938,DMD,X,31627779,31627779,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312940,DMD,X,31627816,31627816,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312941,DMD,X,31496915,31496915,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312944,DMD,X,31729715,31729715,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312946,DMD,X,31478267,31478267,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312949,DMD,X,31444564,31444564,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312952,DMD,X,33020155,33020155,Deletion,Pathogenic,7,HIGH,Structural
+1312953,DMD,X,31496856,31496856,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312954,DMD,X,31478982,31478982,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312955,DMD,X,32595878,32595878,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312956,DMD,X,31679374,31679374,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312957,DMD,X,31773992,31773992,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312961,DMD,X,32699110,32699110,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312965,DMD,X,32699222,32699222,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312975,DMD,X,32565821,32565821,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312980,DMD,X,32501818,32501818,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312986,DMD,X,32468689,32468689,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312988,DMD,X,32464673,32464673,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312992,DMD,X,32464606,32464606,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312993,DMD,X,32464588,32464588,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1312996,DMD,X,32454703,32454703,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1313005,DMD,X,32411835,32411835,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1313007,DMD,X,32380562,32380562,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1313008,DMD,X,32365193,32365193,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1313010,DMD,X,32463438,32463438,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1313013,DMD,X,32362904,32362904,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1313015,DMD,X,32365036,32365036,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1313016,DMD,X,32438240,32438240,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1313018,DMD,X,32389500,32389500,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1313020,DMD,X,32287569,32287569,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1313021,DMD,X,32343262,32343262,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1313022,DMD,X,32216963,32216963,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1313024,DMD,X,32380681,32380681,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1313028,DMD,X,31774031,31774031,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1313031,DMD,X,31932183,31932183,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1313038,DMD,X,31209616,31209616,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1313040,DMD,X,31204029,31204029,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1313042,DMD,X,31323660,31323660,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1313045,DMD,X,31173602,31173603,Duplication,Pathogenic,7,HIGH,Structural
+1314518,DMD,X,33211312,33211312,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1314521,DMD,X,31210914,31210914,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1314529,DMD,X,31223117,31223118,Duplication,Likely pathogenic,6,HIGH,Structural
+1321752,DMD,X,31929597,31929597,Deletion,Pathogenic,7,HIGH,Structural
+1322191,DMD,X,31177965,31177969,Deletion,Likely pathogenic,6,HIGH,Structural
+1323408,DMD,X,31627863,31627863,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1323971,DMD,X,31836720,31836721,Duplication,Likely pathogenic,6,HIGH,Structural
+1334564,DMD,X,32464652,32464652,Deletion,Likely pathogenic,6,HIGH,Structural
+1334566,DMD,X,32491482,32491483,Deletion,Likely pathogenic,6,HIGH,Structural
+1334567,DMD,X,32823365,32823365,Deletion,Likely pathogenic,6,HIGH,Structural
+1334568,DMD,X,32614382,32614383,Deletion,Likely pathogenic,6,HIGH,Structural
+1336201,DMD,X,31968338,31968338,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1336976,DMD,X,31169602,31169602,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1338358,DMD,X,32595768,32595768,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1340362,DMD,X,32448596,32448597,Duplication,Pathogenic,7,HIGH,Structural
+1340462,DMD,X,31507386,31507387,Duplication,Pathogenic,7,HIGH,Structural
+1340991,DMD,X,32809526,32809535,Deletion,Pathogenic,7,HIGH,Structural
+1346461,DMD,X,32849822,32849823,Deletion,Likely pathogenic,6,HIGH,Structural
+1346580,DMD,X,32849821,32849821,Deletion,Likely pathogenic,6,HIGH,Structural
+1349142,DMD,X,32362840,32362840,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1352555,DMD,X,32364631,32364632,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+1353332,DMD,X,31223097,31223097,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1358244,DMD,X,31729639,31729640,Duplication,Pathogenic/Likely pathogenic,7,HIGH,Structural
+1364043,DMD,X,32809496,32809496,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1364400,DMD,X,31209663,31209663,Deletion,Pathogenic,7,HIGH,Structural
+1365909,DMD,X,32468650,32468650,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1366585,DMD,X,32464676,32464676,Deletion,Pathogenic,7,HIGH,Structural
+1371170,DMD,X,32816598,32816598,Deletion,Pathogenic,7,HIGH,Structural
+1371201,DMD,X,32614397,32614400,Deletion,Pathogenic,7,HIGH,Structural
+1371271,DMD,X,32216976,32216977,Deletion,Pathogenic,7,HIGH,Structural
+1373616,DMD,X,32614396,32614396,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1379298,DMD,X,32573634,32573634,Deletion,Pathogenic,7,HIGH,Structural
+1379798,DMD,X,32448551,32448552,Duplication,Pathogenic,7,HIGH,Structural
+1385061,DMD,X,32468711,32468711,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1386970,DMD,X,32545300,32545310,Deletion,Pathogenic,7,HIGH,Structural
+1387010,DMD,X,31169541,31169542,Duplication,Pathogenic,7,HIGH,Structural
+1389706,DMD,X,31932079,31932079,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1391989,DMD,X,31223083,31223084,Duplication,Pathogenic,7,HIGH,Structural
+1393430,DMD,X,32438251,32438252,Duplication,Pathogenic,7,HIGH,Structural
+1396714,DMD,X,32468511,32468517,Deletion,Pathogenic,7,HIGH,Structural
+1398976,DMD,X,32342283,32342283,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1400114,DMD,X,32380613,32380617,Deletion,Pathogenic,7,HIGH,Structural
+1400307,DMD,X,31444600,31444600,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1400491,DMD,X,31820069,31820481,Deletion,Likely pathogenic,6,HIGH,Structural
+1403347,DMD,X,31223123,31223123,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1405479,DMD,X,32310246,32310246,Deletion,Pathogenic,7,HIGH,Structural
+1409749,DMD,X,32346017,32346020,Deletion,Pathogenic,7,HIGH,Structural
+1410049,DMD,X,32644164,32644164,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1412079,DMD,X,32595877,32595877,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1414241,DMD,X,32343224,32343224,Deletion,Pathogenic,7,HIGH,Structural
+1418782,DMD,X,31206586,31206586,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1422521,DMD,X,31178675,31178675,Deletion,Pathogenic,7,HIGH,Structural
+1426081,DMD,X,31479052,31479053,Insertion,Pathogenic,6,HIGH,Structural
+1428027,DMD,X,31169514,31169514,Deletion,Pathogenic,7,HIGH,Structural
+1428436,DMD,X,31507398,31507398,Deletion,Pathogenic,7,HIGH,Structural
+1429663,DMD,X,31729688,31729688,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1431377,DMD,X,31204000,31204001,Duplication,Pathogenic,7,HIGH,Structural
+1431548,DMD,X,32844786,32844787,Duplication,Pathogenic,7,HIGH,Structural
+1432016,DMD,X,32491477,32491484,Deletion,Pathogenic,7,HIGH,Structural
+1432096,DMD,X,32565715,32565715,Deletion,Pathogenic,7,HIGH,Structural
+1432164,DMD,X,31203966,31203966,Deletion,Pathogenic,7,HIGH,Structural
+1432314,DMD,X,32343130,32343135,Deletion,Likely pathogenic,6,HIGH,Structural
+1435301,DMD,X,31875238,31875238,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1437362,DMD,X,32454700,32454700,Deletion,Pathogenic,7,HIGH,Structural
+1438742,DMD,X,32472279,32472280,Duplication,Pathogenic,7,HIGH,Structural
+1438744,DMD,X,33020162,33020163,Duplication,Pathogenic,7,HIGH,Structural
+1438909,DMD,X,32287600,32287606,Deletion,Pathogenic,7,HIGH,Structural
+1438911,DMD,X,32816610,32816611,Duplication,Pathogenic,7,HIGH,Structural
+1438963,DMD,X,32545241,32545253,Deletion,Pathogenic,7,HIGH,Structural
+1441093,DMD,X,31929669,31929670,Duplication,Pathogenic,7,HIGH,Structural
+1444607,DMD,X,32644280,32644280,Deletion,Pathogenic,7,HIGH,Structural
+1444866,DMD,X,32491296,32491297,Duplication,Pathogenic,7,HIGH,Structural
+1445135,DMD,X,32573848,32573848,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1447553,DMD,X,31147319,31147319,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1447635,DMD,X,32390142,32390142,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1449993,DMD,X,31203960,31203960,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1451183,DMD,X,31507311,31507312,Duplication,Pathogenic,7,HIGH,Structural
+1451331,DMD,X,32454745,32454746,Duplication,Pathogenic,7,HIGH,Structural
+1451377,DMD,X,31774121,31774121,Deletion,Pathogenic,7,HIGH,Structural
+1454379,DMD,X,32343174,32343174,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1454559,DMD,X,32463590,32463590,Deletion,Pathogenic,7,HIGH,Structural
+1457296,DMD,X,32816469,32816470,Deletion,Pathogenic,7,HIGH,Structural
+1458053,DMD,X,31204099,31204100,Insertion,Pathogenic,6,HIGH,Structural
+1460293,DMD,X,32389504,32389504,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1464503,DMD,X,31146357,31146357,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1464574,DMD,X,31627671,31627671,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1464672,DMD,X,32287702,32287702,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1464736,DMD,X,32809613,32809613,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1466993,DMD,X,32346061,32346062,Duplication,Pathogenic,7,HIGH,Structural
+1467369,DMD,X,32390108,32390109,Duplication,Pathogenic,7,HIGH,Structural
+1468104,DMD,X,31729659,31729662,Deletion,Pathogenic,7,HIGH,Structural
+1469750,DMD,X,31203960,31203960,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1470234,DMD,X,32823366,32823366,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+1471362,DMD,X,32614352,32614352,Deletion,Pathogenic,7,HIGH,Structural
+1471648,DMD,X,32468557,32468557,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1474204,DMD,X,31875349,31875349,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1476459,DMD,X,32644157,32644157,Deletion,Pathogenic,7,HIGH,Structural
+1477329,DMD,X,32464649,32464649,Deletion,Pathogenic,7,HIGH,Structural
+1477724,DMD,X,32389603,32389606,Deletion,Pathogenic,7,HIGH,Structural
+1477998,DMD,X,32645153,32645153,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1484487,DMD,X,32389674,32389674,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1484770,DMD,X,31147509,31147509,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+1490983,DMD,X,32438278,32438279,Duplication,Pathogenic,7,HIGH,Structural
+1491019,DMD,X,31773959,31773959,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1491045,DMD,X,32386357,32386357,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1491115,DMD,X,31679455,31679455,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1492729,DMD,X,32491284,32491285,Duplication,Pathogenic,7,HIGH,Structural
+1492898,DMD,X,31203956,31203956,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1496356,DMD,X,31875226,31875226,Deletion,Pathogenic,7,HIGH,Structural
+1497020,DMD,X,31178757,31178757,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1499838,DMD,X,32472210,32472211,Insertion,Pathogenic,6,HIGH,Structural
+1504518,DMD,X,31478243,31478243,Deletion,Pathogenic,7,HIGH,Structural
+1506223,DMD,X,31260973,31260973,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1509433,DMD,X,31479079,31479079,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1510721,DMD,X,31507387,31507387,Deletion,Pathogenic,7,HIGH,Structural
+1513149,DMD,X,32380661,32380661,Deletion,Pathogenic,7,HIGH,Structural
+1517435,DMD,X,32343216,32343217,Duplication,Likely pathogenic,6,HIGH,Structural
+1517497,DMD,X,31261002,31261003,Duplication,Likely pathogenic,6,HIGH,Structural
+1517510,DMD,X,32816491,32816492,Duplication,Likely pathogenic,6,HIGH,Structural
+1671374,DMD,X,32809511,32809511,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1677710,DMD,X,31147394,31147395,Duplication,Pathogenic,7,HIGH,Structural
+1677711,DMD,X,31178664,31178664,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1677715,DMD,X,31182736,31182736,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1677716,DMD,X,31182806,31182806,Deletion,Pathogenic,7,HIGH,Structural
+1677717,DMD,X,31182858,31182859,Duplication,Pathogenic,7,HIGH,Structural
+1677718,DMD,X,31182906,31182906,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1677719,DMD,X,31204001,31204001,Deletion,Pathogenic,7,HIGH,Structural
+1677720,DMD,X,31206583,31206584,Deletion,Pathogenic,7,HIGH,Structural
+1677721,DMD,X,31206589,31206593,Deletion,Pathogenic,7,HIGH,Structural
+1677722,DMD,X,31209574,31209574,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1677723,DMD,X,31209700,31209700,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1677725,DMD,X,31223122,31223122,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1677726,DMD,X,31260953,31260960,Deletion,Pathogenic,7,HIGH,Structural
+1677727,DMD,X,31260957,31260958,Deletion,Pathogenic,7,HIGH,Structural
+1677728,DMD,X,31323621,31323628,Deletion,Pathogenic,7,HIGH,Structural
+1677729,DMD,X,31496889,31496889,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1677730,DMD,X,31507354,31507355,Duplication,Pathogenic,7,HIGH,Structural
+1677731,DMD,X,31627684,31627684,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1677733,DMD,X,31627863,31627863,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1677734,DMD,X,31679588,31679588,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1677735,DMD,X,31819971,31819971,Deletion,Pathogenic,7,HIGH,Structural
+1677736,DMD,X,31875276,31875276,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1677737,DMD,X,31929694,31929694,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1677738,DMD,X,31968439,31968439,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1677739,DMD,X,31968493,31968494,Duplication,Pathogenic,7,HIGH,Structural
+1677741,DMD,X,32346000,32346003,Deletion,Pathogenic,7,HIGH,Structural
+1677742,DMD,X,32364605,32364605,Deletion,Pathogenic,7,HIGH,Structural
+1677743,DMD,X,32364658,32364658,Deletion,Pathogenic,7,HIGH,Structural
+1677744,DMD,X,32365172,32365173,Deletion,Pathogenic,7,HIGH,Structural
+1677745,DMD,X,32380569,32380569,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1677747,DMD,X,32380632,32380632,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1677748,DMD,X,32389624,32389625,Duplication,Pathogenic,7,HIGH,Structural
+1677749,DMD,X,32390168,32390180,Deletion,Pathogenic,7,HIGH,Structural
+1677750,DMD,X,32438259,32438260,Insertion,Pathogenic,6,HIGH,Structural
+1677751,DMD,X,32438342,32438343,Insertion,Pathogenic,6,HIGH,Structural
+1677752,DMD,X,32491400,32491400,Deletion,Pathogenic,7,HIGH,Structural
+1677753,DMD,X,32501830,32501830,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1677754,DMD,X,32501841,32501844,Deletion,Pathogenic,7,HIGH,Structural
+1677755,DMD,X,32518084,32518085,Deletion,Pathogenic,7,HIGH,Structural
+1677756,DMD,X,32565752,32565753,Duplication,Pathogenic,7,HIGH,Structural
+1677757,DMD,X,32565831,32565831,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1677758,DMD,X,32565871,32565872,Duplication,Pathogenic,7,HIGH,Structural
+1677759,DMD,X,32595755,32595755,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1677760,DMD,X,32614305,32614305,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1677761,DMD,X,32645014,32645015,Duplication,Pathogenic,7,HIGH,Structural
+1677762,DMD,X,32699210,32699211,Insertion,Pathogenic,6,HIGH,Structural
+1677763,DMD,X,32809508,32809509,Duplication,Pathogenic,7,HIGH,Structural
+1677764,DMD,X,32844780,32844786,Deletion,Pathogenic,7,HIGH,Structural
+1684183,DMD,X,32310267,32310267,Deletion,Pathogenic,7,HIGH,Structural
+1690846,DMD,X,31323638,31323638,Deletion,Pathogenic,7,HIGH,Structural
+1690878,DMD,X,31774107,31774107,Deletion,Likely pathogenic,6,HIGH,Structural
+1695060,DMD,X,31169563,31169564,Duplication,Pathogenic,7,HIGH,Structural
+1698877,DMD,X,31444505,31444505,Deletion,Pathogenic,7,HIGH,Structural
+1698948,DMD,X,31968468,31968468,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1699073,DMD,X,32545157,32545157,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1699074,DMD,X,32365013,32365037,Deletion,Likely pathogenic,6,HIGH,Structural
+1706623,DMD,X,32454810,32454810,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1706717,DMD,X,32342283,32342283,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1706737,DMD,X,32565765,32565765,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1707677,DMD,X,32343211,32343211,Deletion,Likely pathogenic,6,HIGH,Structural
+1708077,DMD,X,32454764,32454765,Deletion,Likely pathogenic,6,HIGH,Structural
+1708260,DMD,X,31929723,31929723,Deletion,Likely pathogenic,6,HIGH,Structural
+1710121,DMD,X,32849797,32849798,Duplication,Pathogenic,7,HIGH,Structural
+1781786,DMD,X,32464678,32464678,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1783278,DMD,X,32645127,32645127,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1783382,DMD,X,32468500,32468500,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1795862,DMD,X,32823294,32823294,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1820018,DMD,X,32699166,32699166,Deletion,Pathogenic,7,HIGH,Structural
+1820847,DMD,X,32697971,32697971,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1862425,DMD,X,31479023,31479024,Duplication,Pathogenic,7,HIGH,Structural
+1863410,DMD,X,32697983,32697983,Deletion,Likely pathogenic,6,HIGH,Structural
+1863412,DMD,X,32697981,32697982,Duplication,Likely pathogenic,6,HIGH,Structural
+1863413,DMD,X,32645134,32645134,Deletion,Likely pathogenic,6,HIGH,Structural
+1863414,DMD,X,32614385,32614386,Duplication,Likely pathogenic,6,HIGH,Structural
+1863415,DMD,X,32573616,32573616,Deletion,Pathogenic,7,HIGH,Structural
+1863418,DMD,X,32844799,32844800,Duplication,Likely pathogenic,6,HIGH,Structural
+1863420,DMD,X,32485054,32485066,Deletion,Likely pathogenic,6,HIGH,Structural
+1863421,DMD,X,32468511,32468511,Deletion,Likely pathogenic,6,HIGH,Structural
+1863422,DMD,X,32463471,32463471,Deletion,Likely pathogenic,6,HIGH,Structural
+1863424,DMD,X,32438242,32438243,Duplication,Likely pathogenic,6,HIGH,Structural
+1863426,DMD,X,32389655,32389656,Duplication,Pathogenic,7,HIGH,Structural
+1863427,DMD,X,32365084,32365084,Deletion,Likely pathogenic,6,HIGH,Structural
+1863428,DMD,X,32348521,32348528,Deletion,Pathogenic,7,HIGH,Structural
+1863429,DMD,X,32343270,32343271,Duplication,Pathogenic,7,HIGH,Structural
+1863431,DMD,X,32310142,32310142,Deletion,Likely pathogenic,6,HIGH,Structural
+1863432,DMD,X,32287648,32287648,Deletion,Likely pathogenic,6,HIGH,Structural
+1863433,DMD,X,32287672,32287672,Deletion,Likely pathogenic,6,HIGH,Structural
+1863434,DMD,X,32216972,32216972,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1863436,DMD,X,31774174,31774175,Deletion,Likely pathogenic,6,HIGH,Structural
+1863438,DMD,X,31478182,31478192,Deletion,Likely pathogenic,6,HIGH,Structural
+1863439,DMD,X,31444621,31444621,Deletion,Likely pathogenic,6,HIGH,Structural
+1863441,DMD,X,31209604,31209619,Deletion,Likely pathogenic,6,HIGH,Structural
+1863442,DMD,X,31206630,31206631,Deletion,Pathogenic,7,HIGH,Structural
+1863443,DMD,X,31206605,31206612,Deletion,Pathogenic,7,HIGH,Structural
+1863444,DMD,X,32463595,32463595,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1863446,DMD,X,31223046,31223046,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1863451,DMD,X,31177962,31177962,Deletion,Likely pathogenic,6,HIGH,Structural
+1863452,DMD,X,31177960,31177960,Deletion,Likely pathogenic,6,HIGH,Structural
+1878198,DMD,X,31180428,31180429,Duplication,Pathogenic,7,HIGH,Structural
+1878201,DMD,X,31208283,31208283,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+1878202,DMD,X,31479091,31479091,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1878203,DMD,X,31507279,31507279,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1878206,DMD,X,32472280,32472280,Deletion,Pathogenic,7,HIGH,Structural
+1909210,DMD,X,32816601,32816601,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1938005,DMD,X,31206577,31206577,single nucleotide variant,Pathogenic,6,HIGH,SNV
+1971565,DMD,X,32573529,32573529,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2028483,DMD,X,32448501,32448501,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2052709,DMD,X,32644226,32644227,Duplication,Pathogenic/Likely pathogenic,7,HIGH,Structural
+2055392,DMD,X,32491289,32491290,Duplication,Pathogenic,7,HIGH,Structural
+2057454,DMD,X,31261017,31261017,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2057792,DMD,X,32816625,32816626,Duplication,Pathogenic,7,HIGH,Structural
+2058298,DMD,X,31209498,31209499,Duplication,Pathogenic,7,HIGH,Structural
+2060386,DMD,X,31774168,31774168,Deletion,Pathogenic,7,HIGH,Structural
+2062159,DMD,X,31932189,31932190,Duplication,Pathogenic,7,HIGH,Structural
+2062293,DMD,X,32644192,32644193,Duplication,Pathogenic,7,HIGH,Structural
+2062796,DMD,X,32364655,32364655,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2063755,DMD,X,32310153,32310153,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2063979,DMD,X,31875363,31875363,Deletion,Pathogenic,7,HIGH,Structural
+2065105,DMD,X,32345962,32345962,Deletion,Pathogenic,7,HIGH,Structural
+2065682,DMD,X,31875224,31875224,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+2065810,DMD,X,32454742,32454742,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2068251,DMD,X,32545267,32545267,Deletion,Pathogenic,7,HIGH,Structural
+2069020,DMD,X,31932091,31932091,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2071834,DMD,X,32491335,32491336,Duplication,Pathogenic,7,HIGH,Structural
+2073854,DMD,X,32454833,32454833,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2074245,DMD,X,32448542,32448543,Duplication,Pathogenic,7,HIGH,Structural
+2077377,DMD,X,32287665,32287665,Deletion,Pathogenic,7,HIGH,Structural
+2081631,DMD,X,32348407,32348408,Duplication,Pathogenic,7,HIGH,Structural
+2083219,DMD,X,31774075,31774075,Deletion,Pathogenic,7,HIGH,Structural
+2084048,DMD,X,31182736,31182736,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2084134,DMD,X,32310123,32310124,Duplication,Pathogenic,7,HIGH,Structural
+2084222,DMD,X,32448585,32448586,Deletion,Pathogenic,7,HIGH,Structural
+2084835,DMD,X,31679394,31679394,Deletion,Pathogenic,7,HIGH,Structural
+2084946,DMD,X,32365024,32365024,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2085482,DMD,X,32844842,32844842,Deletion,Pathogenic,7,HIGH,Structural
+2085921,DMD,X,32464610,32464611,Duplication,Pathogenic,7,HIGH,Structural
+2088235,DMD,X,32463547,32463547,Deletion,Pathogenic,7,HIGH,Structural
+2088654,DMD,X,31729629,31729629,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2088695,DMD,X,31875319,31875319,Deletion,Pathogenic,7,HIGH,Structural
+2089199,DMD,X,32464605,32464606,Deletion,Pathogenic,7,HIGH,Structural
+2096471,DMD,X,32386345,32386346,Duplication,Pathogenic,7,HIGH,Structural
+2097444,DMD,X,31627791,31627792,Duplication,Pathogenic,7,HIGH,Structural
+2098336,DMD,X,32816596,32816596,Deletion,Pathogenic,7,HIGH,Structural
+2102482,DMD,X,32464637,32464637,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2107968,DMD,X,31204055,31204056,Insertion,Pathogenic,6,HIGH,Structural
+2108212,DMD,X,32448605,32448605,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2112254,DMD,X,31206597,31206597,Deletion,Pathogenic,7,HIGH,Structural
+2112404,DMD,X,32342248,32342249,Duplication,Pathogenic,7,HIGH,Structural
+2114578,DMD,X,32809594,32809594,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2120193,DMD,X,31836786,31836786,Deletion,Pathogenic,7,HIGH,Structural
+2120195,DMD,X,31178737,31178737,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2122725,DMD,X,32463596,32463596,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2128136,DMD,X,32380574,32380574,Deletion,Pathogenic,7,HIGH,Structural
+2136254,DMD,X,32849814,32849815,Duplication,Pathogenic,7,HIGH,Structural
+2145332,DMD,X,31627812,31628363,Deletion,Likely pathogenic,6,HIGH,Structural
+2145399,DMD,X,32463533,32463545,Deletion,Pathogenic,7,HIGH,Structural
+2148683,DMD,X,32468701,32468701,Deletion,Pathogenic,7,HIGH,Structural
+2151354,DMD,X,32518105,32518105,Deletion,Pathogenic,7,HIGH,Structural
+2151569,DMD,X,31929649,31929649,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2152825,DMD,X,32364705,32364705,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2153867,DMD,X,32809527,32809527,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2157684,DMD,X,32518016,32518016,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2160364,DMD,X,32484954,32484954,Deletion,Pathogenic,7,HIGH,Structural
+2161937,DMD,X,31169489,31169490,Deletion,Pathogenic,7,HIGH,Structural
+2163721,DMD,X,31479087,31479087,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2167373,DMD,X,31875187,31875187,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2170485,DMD,X,31182827,31182828,Duplication,Pathogenic/Likely pathogenic,7,HIGH,Structural
+2171343,DMD,X,31496932,31496932,Deletion,Pathogenic,7,HIGH,Structural
+2173240,DMD,X,32565714,32565715,Duplication,Pathogenic,7,HIGH,Structural
+2174952,DMD,X,31478183,31478184,Duplication,Pathogenic,7,HIGH,Structural
+2176605,DMD,X,31820053,31820053,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2182951,DMD,X,32816567,32816568,Duplication,Pathogenic,7,HIGH,Structural
+2183259,DMD,X,31209503,31209504,Deletion,Pathogenic,7,HIGH,Structural
+2183645,DMD,X,32809522,32809522,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+2183742,DMD,X,31875299,31875300,Insertion,Pathogenic,6,HIGH,Structural
+2184572,DMD,X,32565719,32565719,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2185322,DMD,X,32348426,32348426,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2402192,DMD,X,32310257,32310258,Duplication,Pathogenic/Likely pathogenic,7,HIGH,Structural
+2403705,DMD,X,32365024,32365024,Deletion,Pathogenic,7,HIGH,Structural
+2408542,DMD,X,32453842,32453842,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2408550,DMD,X,31204079,31204079,Deletion,Pathogenic,7,HIGH,Structural
+2409748,DMD,X,32454660,32454660,Deletion,Likely pathogenic,6,HIGH,Structural
+2409760,DMD,X,32468551,32468552,Deletion,Likely pathogenic,6,HIGH,Structural
+2409763,DMD,X,31627803,31627803,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+2409777,DMD,X,32491286,32491296,Deletion,Likely pathogenic,6,HIGH,Structural
+2409782,DMD,X,31172375,31172376,Deletion,Likely pathogenic,6,HIGH,Structural
+2409811,DMD,X,31875216,31875216,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+2409817,DMD,X,32849820,32849858,Deletion,Likely pathogenic,6,HIGH,Structural
+2409832,DMD,X,32386383,32386383,Deletion,Likely pathogenic,6,HIGH,Structural
+2411151,DMD,X,31180478,31180478,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2416525,DMD,X,32362989,32363677,Deletion,Likely pathogenic,6,HIGH,Structural
+2417781,DMD,X,32849783,32849784,Duplication,Pathogenic,7,HIGH,Structural
+2426298,DMD,X,32217048,32217048,Deletion,Pathogenic,7,HIGH,Structural
+2477103,DMD,X,32454785,32454786,Duplication,Pathogenic,7,HIGH,Structural
+2523825,DMD,X,31479095,31479096,Duplication,Likely pathogenic,6,HIGH,Structural
+2523883,DMD,X,32468655,32468656,Duplication,Pathogenic,7,HIGH,Structural
+2524047,DMD,X,32438372,32438373,Indel,Pathogenic/Likely pathogenic,6,HIGH,Structural
+2543826,DMD,X,32364676,32364676,Deletion,Likely pathogenic,6,HIGH,Structural
+2543827,DMD,X,32364688,32364688,Deletion,Pathogenic,7,HIGH,Structural
+2543835,DMD,X,32389628,32389628,Deletion,Likely pathogenic,6,HIGH,Structural
+2668002,DMD,X,32644304,32644305,Duplication,Pathogenic,7,HIGH,Structural
+2669113,DMD,X,31774024,31774025,Duplication,Pathogenic,7,HIGH,Structural
+2736725,DMD,X,32348339,32348339,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+2737515,DMD,X,32472256,32472256,Deletion,Likely pathogenic,6,HIGH,Structural
+2737577,DMD,X,32464629,32464633,Deletion,Likely pathogenic,6,HIGH,Structural
+2740828,DMD,X,32809575,32809575,Deletion,Pathogenic,7,HIGH,Structural
+2741496,DMD,X,32441308,32441308,Deletion,Likely pathogenic,6,HIGH,Structural
+2742296,DMD,X,32809593,32809593,Deletion,Pathogenic,7,HIGH,Structural
+2752809,DMD,X,31182824,31182824,Deletion,Likely pathogenic,6,HIGH,Structural
+2753148,DMD,X,32345954,32345955,Deletion,Likely pathogenic,6,HIGH,Structural
+2834140,DMD,X,32573847,32573847,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2834144,DMD,X,31204083,31204083,Deletion,Likely pathogenic,6,HIGH,Structural
+2834145,DMD,X,32501762,32501769,Deletion,Likely pathogenic,6,HIGH,Structural
+2839567,DMD,X,31206697,31206697,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2850054,DMD,X,32216926,32216927,Duplication,Pathogenic,7,HIGH,Structural
+2851621,DMD,X,31173603,31173604,Duplication,Likely pathogenic,6,HIGH,Structural
+2851622,DMD,X,32346001,32346002,Deletion,Likely pathogenic,6,HIGH,Structural
+2851623,DMD,X,32697923,32697923,Deletion,Likely pathogenic,6,HIGH,Structural
+2853401,DMD,X,31348609,31348609,Deletion,Pathogenic,7,HIGH,Structural
+2855517,DMD,X,32644145,32644145,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2859608,DMD,X,32454664,32454668,Deletion,Pathogenic,7,HIGH,Structural
+2861140,DMD,X,32386411,32386414,Deletion,Pathogenic,7,HIGH,Structural
+2863412,DMD,X,32310158,32310159,Duplication,Pathogenic,7,HIGH,Structural
+2870316,DMD,X,32573805,32573805,Deletion,Pathogenic,7,HIGH,Structural
+2871454,DMD,X,31875301,31875301,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2873996,DMD,X,31496805,31496805,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2874098,DMD,X,31932228,31932228,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2901103,DMD,X,31627762,31627762,Deletion,Pathogenic,7,HIGH,Structural
+2901831,DMD,X,31177966,31177967,Duplication,Pathogenic,7,HIGH,Structural
+2901835,DMD,X,31223046,31223046,Deletion,Likely pathogenic,6,HIGH,Structural
+2901840,DMD,X,31968338,31968338,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2901845,DMD,X,32345961,32345964,Deletion,Pathogenic,7,HIGH,Structural
+2901848,DMD,X,32386461,32386467,Deletion,Pathogenic,7,HIGH,Structural
+2901851,DMD,X,32468608,32468618,Deletion,Pathogenic,7,HIGH,Structural
+2901855,DMD,X,32518112,32518113,Deletion,Pathogenic,7,HIGH,Structural
+2903904,DMD,X,32216933,32216933,Deletion,Pathogenic,7,HIGH,Structural
+2907521,DMD,X,32365062,32365062,Deletion,Pathogenic,7,HIGH,Structural
+2909889,DMD,X,32364656,32364657,Insertion,Pathogenic,6,HIGH,Structural
+2911135,DMD,X,32699276,32699277,Duplication,Pathogenic,7,HIGH,Structural
+2912482,DMD,X,32645048,32645060,Deletion,Pathogenic,7,HIGH,Structural
+2913089,DMD,X,32697928,32697929,Duplication,Pathogenic,7,HIGH,Structural
+2917161,DMD,X,31820042,31820043,Duplication,Pathogenic,7,HIGH,Structural
+2920431,DMD,X,31929601,31929601,Deletion,Pathogenic,7,HIGH,Structural
+2927184,DMD,X,32448509,32448527,Deletion,Pathogenic,7,HIGH,Structural
+2928222,DMD,X,32545277,32545277,Deletion,Pathogenic,7,HIGH,Structural
+2929154,DMD,X,32411793,32411794,Duplication,Pathogenic,7,HIGH,Structural
+2932656,DMD,X,31478210,31478210,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2932704,DMD,X,32216950,32216950,Deletion,Pathogenic,7,HIGH,Structural
+2932926,DMD,X,31774031,31774031,Deletion,Pathogenic,7,HIGH,Structural
+2944202,DMD,X,32518099,32518099,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2964963,DMD,X,32491359,32491360,Duplication,Pathogenic,7,HIGH,Structural
+2968090,DMD,X,31968375,31968375,Deletion,Pathogenic,7,HIGH,Structural
+2968278,DMD,X,31182905,31182905,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2968889,DMD,X,32348515,32348515,Deletion,Pathogenic,7,HIGH,Structural
+2968905,DMD,X,32343260,32343261,Duplication,Pathogenic,7,HIGH,Structural
+2970050,DMD,X,31875358,31875362,Deletion,Pathogenic,7,HIGH,Structural
+2972710,DMD,X,31223090,31223090,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2972968,DMD,X,32699100,32699144,Deletion,Likely pathogenic,6,HIGH,Structural
+2976592,DMD,X,31177933,31177934,Insertion,Pathogenic,6,HIGH,Structural
+2977087,DMD,X,31657991,31657991,Deletion,Pathogenic,7,HIGH,Structural
+2979894,DMD,X,32697874,32697874,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2980468,DMD,X,32310177,32310178,Duplication,Pathogenic,7,HIGH,Structural
+2980982,DMD,X,31323650,31323650,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2981072,DMD,X,32573834,32573835,Indel,Pathogenic,6,HIGH,Structural
+2983280,DMD,X,32441183,32441184,Duplication,Pathogenic/Likely pathogenic,7,HIGH,Structural
+2986084,DMD,X,32644199,32644199,Deletion,Pathogenic,7,HIGH,Structural
+2986415,DMD,X,31507303,31507303,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+2990110,DMD,X,32389664,32389675,Deletion,Likely pathogenic,6,HIGH,Structural
+2990194,DMD,X,32614315,32614318,Deletion,Pathogenic,7,HIGH,Structural
+2990544,DMD,X,32365019,32365019,Deletion,Likely pathogenic,6,HIGH,Structural
+2991598,DMD,X,31203959,31203959,single nucleotide variant,Pathogenic,6,HIGH,SNV
+2994614,DMD,X,32386356,32386357,Duplication,Pathogenic,7,HIGH,Structural
+2999423,DMD,X,32697872,32697872,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3002140,DMD,X,31260991,31260992,Indel,Pathogenic,6,HIGH,Structural
+3002887,DMD,X,32816487,32816506,Deletion,Pathogenic,7,HIGH,Structural
+3005279,DMD,X,32310099,32310100,Indel,Pathogenic,6,HIGH,Structural
+3005614,DMD,X,31774104,31774104,Deletion,Pathogenic,7,HIGH,Structural
+3005698,DMD,X,32472172,32472172,Deletion,Pathogenic,7,HIGH,Structural
+3007316,DMD,X,31479073,31479074,Insertion,Pathogenic,6,HIGH,Structural
+3010373,DMD,X,31323637,31323638,Duplication,Pathogenic/Likely pathogenic,7,HIGH,Structural
+3011908,DMD,X,31774194,31774194,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3012386,DMD,X,31773980,31773980,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3017582,DMD,X,32823317,32823318,Duplication,Pathogenic,7,HIGH,Structural
+3018168,DMD,X,31180389,31180405,Deletion,Pathogenic,7,HIGH,Structural
+3020024,DMD,X,32464652,32464653,Duplication,Pathogenic,7,HIGH,Structural
+3022294,DMD,X,32310168,32310168,Deletion,Pathogenic,7,HIGH,Structural
+3023286,DMD,X,32386420,32386420,Deletion,Pathogenic,7,HIGH,Structural
+3025555,DMD,X,32386453,32386454,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+3026296,DMD,X,32345970,32345970,Deletion,Pathogenic,7,HIGH,Structural
+3029874,DMD,X,31875374,31875374,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3193892,DMD,X,32448590,32448591,Duplication,Pathogenic,7,HIGH,Structural
+3222240,DMD,X,32698184,32698184,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3380666,DMD,X,32595794,32597410,Deletion,Likely pathogenic,6,HIGH,Structural
+3400321,DMD,X,31182815,31182852,Deletion,Likely pathogenic,6,HIGH,Structural
+3415328,DMD,X,32491519,32491519,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3416256,DMD,X,32463552,32463553,Deletion,Pathogenic,7,HIGH,Structural
+3498112,DMD,X,31932204,31932204,Deletion,Pathogenic,7,HIGH,Structural
+3498767,DMD,X,32472252,32472253,Duplication,Pathogenic,7,HIGH,Structural
+3500577,DMD,X,32816619,32816620,Duplication,Likely pathogenic,6,HIGH,Structural
+3534220,DMD,X,32441307,32441307,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+3534939,DMD,X,32644311,32644311,Deletion,Likely pathogenic,6,HIGH,Structural
+3536507,DMD,X,32284453,32284453,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3541113,DMD,X,32697955,32697955,Deletion,Pathogenic,7,HIGH,Structural
+3541608,DMD,X,32645122,32645128,Deletion,Pathogenic,7,HIGH,Structural
+3541968,DMD,X,31169512,31169512,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3542212,DMD,X,32463562,32463563,Duplication,Pathogenic,7,HIGH,Structural
+3550305,DMD,X,32216915,32216915,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3552121,DMD,X,32468706,32468706,Deletion,Pathogenic,7,HIGH,Structural
+3659015,DMD,X,32345942,32345942,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+3729754,DMD,X,31169487,31169487,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+3731354,DMD,X,31178776,31178777,Deletion,Pathogenic,7,HIGH,Structural
+3748318,DMD,X,32573538,32573538,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3765238,DMD,X,31182786,31182865,Deletion,Pathogenic,7,HIGH,Structural
+3766487,DMD,X,31820068,31820068,Deletion,Pathogenic,7,HIGH,Structural
+3768597,DMD,X,32441224,32441224,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3769302,DMD,X,32454736,32454736,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3771516,DMD,X,32849743,32849744,Duplication,Pathogenic,7,HIGH,Structural
+3773526,DMD,X,32342253,32342253,Deletion,Pathogenic,7,HIGH,Structural
+3775467,DMD,X,31172411,31172411,Deletion,Pathogenic,7,HIGH,Structural
+3778442,DMD,X,32816466,32816466,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3778808,DMD,X,32614345,32614346,Duplication,Pathogenic,7,HIGH,Structural
+3779127,DMD,X,32809508,32809509,Duplication,Pathogenic,7,HIGH,Structural
+3781794,DMD,X,32472209,32472209,Deletion,Pathogenic,7,HIGH,Structural
+3784200,DMD,X,31932229,31932229,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3785008,DMD,X,31323660,31323660,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3788590,DMD,X,32644308,32644308,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3788960,DMD,X,32348419,32348420,Deletion,Pathogenic,7,HIGH,Structural
+3790272,DMD,X,32645153,32645153,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3790351,DMD,X,31507345,31507345,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3790436,DMD,X,32644988,32644988,Deletion,Pathogenic,7,HIGH,Structural
+3797227,DMD,X,32816524,32816540,Deletion,Pathogenic,7,HIGH,Structural
+3797650,DMD,X,31478375,31478375,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3797664,DMD,X,32699169,32699169,Deletion,Pathogenic,7,HIGH,Structural
+3800887,DMD,X,32484983,32484983,Deletion,Pathogenic,7,HIGH,Structural
+3810377,DMD,X,32365144,32365145,Duplication,Pathogenic,7,HIGH,Structural
+3817399,DMD,X,31729630,31729630,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3817400,DMD,X,32697980,32697980,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3824253,DMD,X,32364584,32364584,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3836417,DMD,X,31507422,31507423,Deletion,Pathogenic,7,HIGH,Structural
+3839247,DMD,X,32468698,32468698,Deletion,Pathogenic,7,HIGH,Structural
+3847845,DMD,X,32310230,32310230,Deletion,Pathogenic,7,HIGH,Structural
+3850743,DMD,X,32595878,32595878,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3851169,DMD,X,31679493,31679493,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3851785,DMD,X,32343174,32343174,Deletion,Pathogenic,7,HIGH,Structural
+3852040,DMD,X,32468497,32468497,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3854212,DMD,X,32545244,32545244,Deletion,Pathogenic,7,HIGH,Structural
+3854362,DMD,X,31679459,31679460,Insertion,Pathogenic,6,HIGH,Structural
+3854678,DMD,X,32644209,32644210,Duplication,Pathogenic,7,HIGH,Structural
+3854895,DMD,X,31729680,31729680,Deletion,Pathogenic,7,HIGH,Structural
+3855316,DMD,X,31209496,31209496,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3857354,DMD,X,31178763,31178763,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3857357,DMD,X,31180483,31180483,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3857374,DMD,X,32386449,32386461,Deletion,Pathogenic,7,HIGH,Structural
+3857399,DMD,X,32844795,32844796,Duplication,Pathogenic,7,HIGH,Structural
+3858099,DMD,X,32348515,32348515,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3859002,DMD,X,31146410,31146411,Duplication,Pathogenic/Likely pathogenic,7,HIGH,Structural
+3859387,DMD,X,31169518,31169518,Deletion,Pathogenic,7,HIGH,Structural
+3859389,DMD,X,32501796,32501986,Deletion,Likely pathogenic,6,HIGH,Structural
+3859390,DMD,X,32565753,32565754,Deletion,Pathogenic,7,HIGH,Structural
+3859391,DMD,X,32644135,32644136,Duplication,Pathogenic,7,HIGH,Structural
+3860359,DMD,X,32644200,32644201,Insertion,Pathogenic,6,HIGH,Structural
+3860952,DMD,X,32644136,32644139,Deletion,Pathogenic,7,HIGH,Structural
+3861624,DMD,X,32216945,32216945,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3880871,DMD,X,31223064,31223072,Deletion,Likely pathogenic,6,HIGH,Structural
+3881713,DMD,X,32310252,32310252,Deletion,Likely pathogenic,6,HIGH,Structural
+3883400,DMD,X,31679458,31679459,Duplication,Pathogenic,7,HIGH,Structural
+3884125,DMD,X,32484985,32484985,Deletion,Likely pathogenic,6,HIGH,Structural
+3884198,DMD,X,32595813,32595814,Duplication,Pathogenic/Likely pathogenic,7,HIGH,Structural
+3884815,DMD,X,32463474,32463475,Duplication,Pathogenic/Likely pathogenic,7,HIGH,Structural
+3884816,DMD,X,32463501,32463502,Duplication,Pathogenic,7,HIGH,Structural
+3891585,DMD,X,31679412,31679413,Duplication,Likely pathogenic,6,HIGH,Structural
+3891874,DMD,X,32816471,32816478,Deletion,Likely pathogenic,6,HIGH,Structural
+3892350,DMD,X,31178668,31178668,single nucleotide variant,Pathogenic,6,HIGH,SNV
+3897285,DMD,X,32816495,32816495,Deletion,Pathogenic,7,HIGH,Structural
+3960373,DMD,X,32448455,32448455,single nucleotide variant,Pathogenic,6,HIGH,SNV
+4012536,DMD,X,31819973,31819973,single nucleotide variant,Pathogenic/Likely pathogenic,6,HIGH,SNV
+4012700,DMD,X,32365099,32365100,Duplication,Likely pathogenic,6,HIGH,Structural
+4012701,DMD,X,32380516,32380516,single nucleotide variant,Pathogenic,6,HIGH,SNV
+4012702,DMD,X,32448610,32448611,Deletion,Likely pathogenic,6,HIGH,Structural
+4012703,DMD,X,32454752,32454752,Deletion,Likely pathogenic,6,HIGH,Structural
+4014688,DMD,X,32565833,32565834,Deletion,Pathogenic,7,HIGH,Structural
+4016599,DMD,X,32644136,32644136,Deletion,Likely pathogenic,6,HIGH,Structural
+4025869,DMD,X,31729668,31729668,Deletion,Likely pathogenic,6,HIGH,Structural
+4026101,DMD,X,32310261,32310261,Deletion,Likely pathogenic,6,HIGH,Structural
+4179382,DMD,X,31146308,31146311,Deletion,Likely pathogenic,6,HIGH,Structural
+4190337,DMD,X,32485100,32485100,single nucleotide variant,Pathogenic,6,HIGH,SNV
+4190340,DMD,X,31774066,31774066,single nucleotide variant,Pathogenic,6,HIGH,SNV
+4190370,DMD,X,32468669,32468669,single nucleotide variant,Pathogenic,6,HIGH,SNV
+4190372,DMD,X,32342772,32342772,single nucleotide variant,Pathogenic,6,HIGH,SNV
+4191883,DMD,X,31820057,31820063,Deletion,Likely pathogenic,6,HIGH,Structural
+4191884,DMD,X,32386385,32386385,Deletion,Likely pathogenic,6,HIGH,Structural
+4191885,DMD,X,31478178,31478179,Deletion,Likely pathogenic,6,HIGH,Structural
+4191886,DMD,X,32573536,32573536,Deletion,Likely pathogenic,6,HIGH,Structural
+4191887,DMD,X,32491452,32491452,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+4191888,DMD,X,32491285,32491285,Deletion,Likely pathogenic,6,HIGH,Structural
+4191889,DMD,X,32411897,32411897,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+4191890,DMD,X,31875307,31875307,Deletion,Likely pathogenic,6,HIGH,Structural
+4191891,DMD,X,32386453,32386453,Deletion,Likely pathogenic,6,HIGH,Structural
+4191893,DMD,X,32484965,32484966,Duplication,Likely pathogenic,6,HIGH,Structural
+4191894,DMD,X,32565723,32565723,Deletion,Likely pathogenic,6,HIGH,Structural
+4191899,DMD,X,32699195,32699195,Deletion,Likely pathogenic,6,HIGH,Structural
+4191900,DMD,X,31968398,31968399,Duplication,Likely pathogenic,6,HIGH,Structural
+4191901,DMD,X,32287562,32287563,Duplication,Likely pathogenic,6,HIGH,Structural
+4191902,DMD,X,32484967,32484968,Duplication,Likely pathogenic,6,HIGH,Structural
+4191903,DMD,X,31679448,31679449,Duplication,Likely pathogenic,6,HIGH,Structural
+4194668,DMD,X,31875175,31875381,Deletion,Pathogenic,7,HIGH,Structural
+4198627,DMD,X,31658109,31658110,Duplication,Pathogenic,7,HIGH,Structural
+4198881,DMD,X,32454709,32454710,Duplication,Likely pathogenic,6,HIGH,Structural
+4198924,DMD,X,32386456,32386457,Duplication,Likely pathogenic,6,HIGH,Structural
+4389871,DMD,X,31352199,31352200,Duplication,Likely pathogenic,6,HIGH,Structural
+4391637,DMD,X,31774110,31774110,Deletion,Likely pathogenic,6,HIGH,Structural
+4392152,DMD,X,31507422,31507425,Deletion,Likely pathogenic,6,HIGH,Structural
+4392155,DMD,X,31729681,31729681,single nucleotide variant,Pathogenic,6,HIGH,SNV
+4392168,DMD,X,31507402,31507402,Deletion,Likely pathogenic,6,HIGH,Structural
+4392870,DMD,X,31180412,31180412,Deletion,Likely pathogenic,6,HIGH,Structural
+4405013,DMD,X,31932225,31932245,Deletion,Likely pathogenic,6,HIGH,Structural
+4405790,DMD,X,31774174,31774175,Duplication,Pathogenic,7,HIGH,Structural
+4406429,DMD,X,32287676,32287676,Deletion,Likely pathogenic,6,HIGH,Structural
+4406538,DMD,X,31820059,31820060,Duplication,Pathogenic,7,HIGH,Structural
+4406564,DMD,X,32348440,32348441,Duplication,Pathogenic,7,HIGH,Structural
+4642681,DMD,X,31774175,31774176,Insertion,Pathogenic,6,HIGH,Structural
+4643660,DMD,X,31679558,31679558,Deletion,Pathogenic,7,HIGH,Structural
+4733364,DMD,X,32645095,32645098,Deletion,Pathogenic,7,HIGH,Structural
+4733368,DMD,X,31178734,31178735,Deletion,Pathogenic/Likely pathogenic,7,HIGH,Structural
+4793918,DMD,X,31203992,31203993,Deletion,Pathogenic,7,HIGH,Structural
+4821224,DMD,X,31261017,31261017,single nucleotide variant,Pathogenic,6,HIGH,SNV
+4821225,DMD,X,31507438,31507438,Deletion,Pathogenic,7,HIGH,Structural
+4821229,DMD,X,32346054,32346054,Deletion,Pathogenic,7,HIGH,Structural
+4821234,DMD,X,32386412,32386412,Deletion,Pathogenic,7,HIGH,Structural
+4821250,DMD,X,32823294,32823294,single nucleotide variant,Pathogenic,6,HIGH,SNV
+4821491,DMD,X,31178709,31178709,Deletion,Pathogenic,7,HIGH,Structural
+4822277,DMD,X,32216967,32216968,Insertion,Pathogenic,6,HIGH,Structural
+4822692,DMD,X,32464638,32464641,Deletion,Pathogenic,7,HIGH,Structural
+4822752,DMD,X,31679569,31679569,single nucleotide variant,Pathogenic,6,HIGH,SNV
+4823283,DMD,X,32287637,32287638,Duplication,Pathogenic,7,HIGH,Structural
+4823373,DMD,X,32454704,32454704,single nucleotide variant,Pathogenic,6,HIGH,SNV
+4823600,DMD,X,32345986,32345989,Deletion,Pathogenic,7,HIGH,Structural
+4824120,DMD,X,32491299,32491302,Deletion,Pathogenic,7,HIGH,Structural
+4824966,DMD,X,33020163,33020163,Deletion,Pathogenic,7,HIGH,Structural
+4824977,DMD,X,32310114,32310115,Duplication,Pathogenic,7,HIGH,Structural
+4825081,DMD,X,32472207,32472845,Deletion,Pathogenic,7,HIGH,Structural
+4825427,DMD,X,32454803,32454807,Deletion,Pathogenic,7,HIGH,Structural
+4826155,DMD,X,32342142,32342142,Deletion,Pathogenic,7,HIGH,Structural
+4826369,DMD,X,31658117,31658118,Duplication,Pathogenic,7,HIGH,Structural
+4826479,DMD,X,32342146,32342158,Deletion,Pathogenic,7,HIGH,Structural
+4826688,DMD,X,32644277,32644283,Deletion,Pathogenic,7,HIGH,Structural
+4829214,DMD,X,31679425,31679425,Deletion,Pathogenic,7,HIGH,Structural
+4829303,DMD,X,31774016,31774016,single nucleotide variant,Pathogenic,6,HIGH,SNV
+4829915,DMD,X,31729659,31729660,Deletion,Pathogenic,7,HIGH,Structural
+4830161,DMD,X,32573598,32573604,Deletion,Pathogenic,7,HIGH,Structural
+4832945,DMD,X,31929729,31929730,Duplication,Pathogenic,7,HIGH,Structural
+4833124,DMD,X,31182775,31182776,Duplication,Pathogenic,7,HIGH,Structural
+4833848,DMD,X,32573762,32573762,Deletion,Pathogenic,7,HIGH,Structural
+4833923,DMD,X,32389540,32389541,Insertion,Pathogenic,6,HIGH,Structural
+4834090,DMD,X,32217000,32217001,Duplication,Pathogenic,7,HIGH,Structural
+4834361,DMD,X,32844846,32844847,Duplication,Pathogenic,7,HIGH,Structural
+4834573,DMD,X,31932083,31932084,Duplication,Pathogenic,7,HIGH,Structural
+4835636,DMD,X,31929613,31929614,Duplication,Pathogenic,7,HIGH,Structural
+4836139,DMD,X,32463502,32463502,Deletion,Pathogenic,7,HIGH,Structural
+4837006,DMD,X,32386386,32386386,Deletion,Pathogenic,7,HIGH,Structural
+4838980,DMD,X,32348423,32348423,Deletion,Pathogenic,7,HIGH,Structural
+4839220,DMD,X,31968330,31968339,Deletion,Likely pathogenic,6,HIGH,Structural
+4839709,DMD,X,33020182,33020183,Duplication,Pathogenic,7,HIGH,Structural
+4839909,DMD,X,32518124,32518124,Deletion,Pathogenic,7,HIGH,Structural
+4840621,DMD,X,32438246,32438247,Duplication,Pathogenic,7,HIGH,Structural
+4840663,DMD,X,31836801,31836801,single nucleotide variant,Pathogenic,6,HIGH,SNV
+4843520,DMD,X,31223055,31223056,Duplication,Pathogenic,7,HIGH,Structural
+4843521,DMD,X,31507315,31507318,Deletion,Pathogenic,7,HIGH,Structural
+4843865,DMD,X,32362912,32362916,Deletion,Pathogenic,7,HIGH,Structural
+4844505,DMD,X,32844782,32844782,single nucleotide variant,Pathogenic,6,HIGH,SNV
+4845445,DMD,X,32390097,32390098,Duplication,Pathogenic,7,HIGH,Structural
+4845551,DMD,X,32348474,32348474,Deletion,Pathogenic,7,HIGH,Structural
+4845927,DMD,X,31774032,31774032,Indel,Pathogenic,6,HIGH,Structural
+4847541,DMD,X,32573766,32573767,Deletion,Pathogenic,7,HIGH,Structural
